@@ -1,0 +1,3081 @@
+[
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 30,
+    "timestamp": 1.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 5.28900146484375,
+        "bbox_overlap": 0.18962124849243125,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 60,
+    "timestamp": 2.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.9204155802726746,
+        "tip_distance": 6.366753578186035,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.17450457529046712,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.18529570757661878,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 0.9502287626266479,
+        "tip_distance": 3.981698989868164,
+        "palm_distance": 11.553109169006348,
+        "bbox_overlap": 0.0897269676606059,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.17197782282043553,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 90,
+    "timestamp": 3.0,
+    "events": [
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.10817482340416519,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.09687250826322047,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 120,
+    "timestamp": 4.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 150,
+    "timestamp": 5.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 180,
+    "timestamp": 6.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 210,
+    "timestamp": 7.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.11316988740141608,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 240,
+    "timestamp": 8.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 270,
+    "timestamp": 9.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 300,
+    "timestamp": 10.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1472357630252572,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 8.539432525634766,
+        "bbox_overlap": 0.1719318221232018,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 330,
+    "timestamp": 11.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15888634932325865,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 0.9602975726127625,
+        "tip_distance": 3.176194190979004,
+        "palm_distance": 26.987544059753418,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 11,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.19378601997585804,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 360,
+    "timestamp": 12.0,
+    "events": [
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.21503698147162773,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 390,
+    "timestamp": 13.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 30.70798397064209,
+        "bbox_overlap": 0.45033965882942883,
+        "inside_fingertips": 2,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 2,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 38.43839454650879,
+        "bbox_overlap": 0.04833286962406677,
+        "inside_fingertips": 3,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.23417389630176405,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 420,
+    "timestamp": 14.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 42.64770030975342,
+        "bbox_overlap": 0.2956601116012155,
+        "inside_fingertips": 3,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 9,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 40.1265869140625,
+        "bbox_overlap": 0.08059329187935002,
+        "inside_fingertips": 3,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 12.41644287109375,
+        "bbox_overlap": 0.23743707089949015,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 450,
+    "timestamp": 15.0,
+    "events": [
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.13018787445902893,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.17012906027721617,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 480,
+    "timestamp": 16.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 510,
+    "timestamp": 17.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.31709783077239995,
+        "tip_distance": 54.63217353820801,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.026004459716812246,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 20,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1392095889150327,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.7257229804992675,
+        "tip_distance": 21.942161560058594,
+        "palm_distance": 60.09799575805664,
+        "bbox_overlap": 0.0031477801113871536,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 20,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1636166958841935,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 540,
+    "timestamp": 18.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.9160432100296021,
+        "tip_distance": 6.716543197631836,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.014008541976580462,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 23,
+        "object_class": "chair"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8778594374656677,
+        "tip_distance": 9.771245002746582,
+        "palm_distance": 64.54980850219727,
+        "bbox_overlap": 0.0180162935224167,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 20,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 18.549808502197266,
+        "bbox_overlap": 0.1295068603333989,
+        "inside_fingertips": 4,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 570,
+    "timestamp": 19.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 5.7652692794799805,
+        "bbox_overlap": 0.011344313264627875,
+        "inside_fingertips": 1,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 23,
+        "object_class": "chair"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.6074249376350518,
+        "tip_distance": 31.406004989195853,
+        "palm_distance": 54.47791004180908,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 15.970809936523438,
+        "bbox_overlap": 0.1788947735994755,
+        "inside_fingertips": 4,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.3103193483404387,
+        "tip_distance": 55.174452132764905,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.010831053058550196,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.22198987006811063,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 600,
+    "timestamp": 20.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.4518041537009877,
+        "tip_distance": 43.855667703920986,
+        "palm_distance": 49.85000991821289,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 12.699777603149414,
+        "bbox_overlap": 0.1546125051677941,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.19036553157661873,
+        "tip_distance": 64.7707574738705,
+        "palm_distance": 5.688405990600586,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.2190361296029079,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 630,
+    "timestamp": 21.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 660,
+    "timestamp": 22.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.12218128829366186,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.18206350051420964,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 690,
+    "timestamp": 23.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.10710877659493867,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.16369279340864668,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 720,
+    "timestamp": 24.0,
+    "events": [
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.10727408158794964,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.13518947408731785,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 750,
+    "timestamp": 25.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 30.160736083984375,
+        "bbox_overlap": 0.02732486765390644,
+        "inside_fingertips": 1,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.3095772265162108,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 1,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 780,
+    "timestamp": 26.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.6037700015504757,
+        "tip_distance": 31.698399875961947,
+        "palm_distance": 23.33810009485824,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 44,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 11.276145935058594,
+        "bbox_overlap": 0.17516035747443967,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 45,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 810,
+    "timestamp": 27.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 12.623645782470703,
+        "bbox_overlap": 0.17666743915821653,
+        "inside_fingertips": 1,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.169848224066755,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 0.818182909488678,
+        "tip_distance": 14.545367240905762,
+        "palm_distance": 39.54434585571289,
+        "bbox_overlap": 0.06882293171476449,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15940199180120954,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 840,
+    "timestamp": 28.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8807510018348694,
+        "tip_distance": 9.53991985321045,
+        "palm_distance": 23.816386222839355,
+        "bbox_overlap": 0.10797212100507173,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15615604522558976,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.6575580716133118,
+        "tip_distance": 27.39535427093506,
+        "palm_distance": 18.793771743774414,
+        "bbox_overlap": 0.12530729042957617,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.19925641570545266,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 870,
+    "timestamp": 29.0,
+    "events": [
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 0.9156683802604675,
+        "tip_distance": 6.746529579162598,
+        "palm_distance": 21.677621841430664,
+        "bbox_overlap": 0.040710316487234485,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.09427769633784569,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 0.9272475481033325,
+        "tip_distance": 5.820196151733398,
+        "palm_distance": 43.601694107055664,
+        "bbox_overlap": 0.09851722143213391,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15841768109968185,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 900,
+    "timestamp": 30.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.7842491149902344,
+        "tip_distance": 17.26007080078125,
+        "palm_distance": 6.451606750488281,
+        "bbox_overlap": 0.09351200881969941,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.09467015753997676,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.5394912719726562,
+        "tip_distance": 36.8406982421875,
+        "palm_distance": 22.854572296142578,
+        "bbox_overlap": 0.08974582293394308,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 29,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.20932401066032288,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 930,
+    "timestamp": 31.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 960,
+    "timestamp": 32.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.08622688823437388,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.12656751686089843,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 990,
+    "timestamp": 33.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1020,
+    "timestamp": 34.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.14739750722164024,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.18673421115440297,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1050,
+    "timestamp": 35.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1080,
+    "timestamp": 36.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.14991154188731376,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15556463474798382,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1110,
+    "timestamp": 37.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1140,
+    "timestamp": 38.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.19749950774244543,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 6.952934265136719,
+        "bbox_overlap": 0.1432070931040285,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1170,
+    "timestamp": 39.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1200,
+    "timestamp": 40.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.245883689062794,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.2013298665161699,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1230,
+    "timestamp": 41.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1260,
+    "timestamp": 42.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.2021678815372943,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 2.8844871520996094,
+        "bbox_overlap": 0.20133741972950203,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1290,
+    "timestamp": 43.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1320,
+    "timestamp": 44.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8263879179954529,
+        "tip_distance": 13.88896656036377,
+        "palm_distance": 29.35882568359375,
+        "bbox_overlap": 0.06772614532831292,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 64,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.23100117330076483,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1350,
+    "timestamp": 45.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1380,
+    "timestamp": 46.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.13453970606424898,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1410,
+    "timestamp": 47.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.061486536703341955,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1440,
+    "timestamp": 48.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.5705080389976501,
+        "tip_distance": 34.35935688018799,
+        "palm_distance": 17.340251922607422,
+        "bbox_overlap": 0.023683760260831025,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 68,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.12318892184227115,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.19008811712265017,
+        "tip_distance": 64.79295063018799,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.019614597252374397,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 68,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.09856923932241896,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1470,
+    "timestamp": 49.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1500,
+    "timestamp": 50.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 12.24395751953125,
+        "bbox_overlap": 0.1442965326102077,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.11736432688503012,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1530,
+    "timestamp": 51.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1560,
+    "timestamp": 52.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.5671809077262878,
+        "tip_distance": 34.62552738189697,
+        "palm_distance": 18.030506134033203,
+        "bbox_overlap": 0.0811471103317833,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 71,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1335861426120188,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.40049383640289304,
+        "tip_distance": 47.960493087768555,
+        "palm_distance": 24.140467643737793,
+        "bbox_overlap": 0.05764315429705648,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 71,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1038087553180843,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1590,
+    "timestamp": 53.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1620,
+    "timestamp": 54.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1650,
+    "timestamp": 55.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.14084862142910878,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15286840697766835,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1680,
+    "timestamp": 56.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1124109509977531,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.14020456650600158,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1710,
+    "timestamp": 57.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1740,
+    "timestamp": 58.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.2197390762730376,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.14584737367355627,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1770,
+    "timestamp": 59.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 15.28701400756836,
+        "bbox_overlap": 0.168139163377711,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.16657294043566204,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1800,
+    "timestamp": 60.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1830,
+    "timestamp": 61.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.7932437300682068,
+        "tip_distance": 16.540501594543457,
+        "palm_distance": 57.77398260042486,
+        "bbox_overlap": 0.03427806462783507,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 77,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.20964315676806547,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.5768762350082397,
+        "tip_distance": 33.84990119934082,
+        "palm_distance": 41.72342395782471,
+        "bbox_overlap": 0.08977480874370193,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 77,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.12479743488096659,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1860,
+    "timestamp": 62.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1890,
+    "timestamp": 63.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.18521146600188357,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.13947211364576403,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1920,
+    "timestamp": 64.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1225781957319335,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.12240371197224754,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1950,
+    "timestamp": 65.0,
+    "events": [
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.18226299142336821,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1980,
+    "timestamp": 66.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.13576745235709398,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 0.9821019768714905,
+        "tip_distance": 1.4318418502807617,
+        "palm_distance": 36.283907890319824,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2010,
+    "timestamp": 67.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.11002301533347753,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 52.41030406951904,
+        "bbox_overlap": 0.019160252456733654,
+        "inside_fingertips": 4,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2040,
+    "timestamp": 68.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2070,
+    "timestamp": 69.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2100,
+    "timestamp": 70.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.10998044364645491,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 7,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2130,
+    "timestamp": 71.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.08264704247901948,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2160,
+    "timestamp": 72.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8695463418960572,
+        "tip_distance": 10.43629264831543,
+        "palm_distance": 39.942824363708496,
+        "bbox_overlap": 0.009299636435506157,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 72,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1179321728904721,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 0.7997402667999267,
+        "tip_distance": 16.02077865600586,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.2453343311631934,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 72,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.14660635589044646,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2190,
+    "timestamp": 73.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8027946472167968,
+        "tip_distance": 15.77642822265625,
+        "palm_distance": 45.3063325881958,
+        "bbox_overlap": 0.030505799495871285,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 83,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.16187540118760288,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2220,
+    "timestamp": 74.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.12270770464967587,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.09096073900329407,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2250,
+    "timestamp": 75.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2280,
+    "timestamp": 76.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.6169423591130379,
+        "tip_distance": 30.644611270956975,
+        "palm_distance": 35.463775634765625,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 83,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1664285268971518,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2310,
+    "timestamp": 77.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8585225105285644,
+        "tip_distance": 11.318199157714844,
+        "palm_distance": 5.608770370483398,
+        "bbox_overlap": 0.12426382860238994,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 83,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.17480538918866023,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8939518451690673,
+        "tip_distance": 8.48385238647461,
+        "palm_distance": 27.369715690612793,
+        "bbox_overlap": 0.042149606099521404,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 83,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15420565030372335,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2340,
+    "timestamp": 78.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8680505871772766,
+        "tip_distance": 10.555953025817871,
+        "palm_distance": 6.8232269287109375,
+        "bbox_overlap": 0.15504646376722803,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 83,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.13737854069188415,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 0.8689483880996705,
+        "tip_distance": 10.484128952026367,
+        "palm_distance": 35.22885799407959,
+        "bbox_overlap": 0.015159780041484338,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 83,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15061680177803344,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2370,
+    "timestamp": 79.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2400,
+    "timestamp": 80.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8044075715526376,
+        "tip_distance": 15.647394275788988,
+        "palm_distance": 39.25784492492676,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 72,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.19253600962450118,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 94,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.732690748252456,
+        "tip_distance": 21.384740139803522,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.07291151415514818,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 72,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.12291195988301637,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 94,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2430,
+    "timestamp": 81.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.7611379265785218,
+        "tip_distance": 19.10896587371826,
+        "palm_distance": 31.80950355529785,
+        "bbox_overlap": 0.014668899093281357,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 99,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.17714131566025204,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2460,
+    "timestamp": 82.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.5849134445190429,
+        "tip_distance": 33.20692443847656,
+        "palm_distance": 15.487188339233398,
+        "bbox_overlap": 0.0821212288365549,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 101,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.17183858841014002,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2490,
+    "timestamp": 83.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.07952356753452024,
+        "inside_fingertips": 3,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2520,
+    "timestamp": 84.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15006717851124043,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2550,
+    "timestamp": 85.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.6992170572280884,
+        "tip_distance": 24.06263542175293,
+        "palm_distance": 66.66121435165405,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2580,
+    "timestamp": 86.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 35.98769569396973,
+        "bbox_overlap": 0.026584223059580026,
+        "inside_fingertips": 1,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.18060348264497408,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2610,
+    "timestamp": 87.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.7364492058753968,
+        "tip_distance": 21.08406352996826,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.04877287763854944,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 104,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.17772521628777246,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2640,
+    "timestamp": 88.0,
+    "events": [
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 4.838159561157227,
+        "bbox_overlap": 0.18774617621696862,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.10125893887791387,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2670,
+    "timestamp": 89.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2700,
+    "timestamp": 90.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 5.952497482299805,
+        "bbox_overlap": 0.13873782678435415,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 2.863506317138672,
+        "bbox_overlap": 0.11326998016639894,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2730,
+    "timestamp": 91.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 8.748008728027344,
+        "bbox_overlap": 0.1506064501474461,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 26.009188652038574,
+        "bbox_overlap": 0.12374412515457742,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2760,
+    "timestamp": 92.0,
+    "events": [
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 39.30684471130371,
+        "bbox_overlap": 0.08488562827012554,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2790,
+    "timestamp": 93.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 11.281821250915527,
+        "bbox_overlap": 0.15813586779378813,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 34.11606407165527,
+        "bbox_overlap": 0.07762301978933327,
+        "inside_fingertips": 4,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2820,
+    "timestamp": 94.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2850,
+    "timestamp": 95.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 47.76883125305176,
+        "bbox_overlap": 0.0714666380087445,
+        "inside_fingertips": 4,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 12.468132972717285,
+        "bbox_overlap": 0.14564395904582836,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2880,
+    "timestamp": 96.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2910,
+    "timestamp": 97.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.21627266091031422,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 94,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 46.7310094833374,
+        "bbox_overlap": 0.14938506107581126,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 94,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2940,
+    "timestamp": 98.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2970,
+    "timestamp": 99.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.712147201866127,
+        "tip_distance": 23.028223850709836,
+        "palm_distance": 55.76374141757293,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 110,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 6.58814811706543,
+        "bbox_overlap": 0.16906607068433055,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 94,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8318686165056656,
+        "tip_distance": 13.450510679546754,
+        "palm_distance": 31.616596607211264,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 110,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.14553679341101503,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 94,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3000,
+    "timestamp": 100.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3030,
+    "timestamp": 101.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8175956249237061,
+        "tip_distance": 14.592350006103516,
+        "palm_distance": 16.584199905395508,
+        "bbox_overlap": 0.1367091542768588,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 113,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 55.43037414550781,
+        "bbox_overlap": 0.17483259498338263,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 108,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "NEAR",
+        "confidence": 0.6121104121208191,
+        "tip_distance": 31.031167030334473,
+        "palm_distance": 26.649449113155185,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 113,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.18193015778368185,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 108,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3060,
+    "timestamp": 102.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.8474003672599792,
+        "tip_distance": 12.20797061920166,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1740377089773124,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 114,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 17.388286590576172,
+        "bbox_overlap": 0.2149629648856995,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 115,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3090,
+    "timestamp": 103.0,
+    "events": [
+      {
+        "state": "NEAR",
+        "confidence": 0.650128710269928,
+        "tip_distance": 27.98970317840576,
+        "palm_distance": 34.52134704589844,
+        "bbox_overlap": 0.0,
+        "inside_fingertips": 0,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 116,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.3898747506097232,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 117,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3120,
+    "timestamp": 104.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 20.705734252929688,
+        "bbox_overlap": 0.24598100873419487,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 94,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3150,
+    "timestamp": 105.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.168342022315086,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 121,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.2879797635515428,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 121,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3180,
+    "timestamp": 106.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3210,
+    "timestamp": 107.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 20.25077724456787,
+        "bbox_overlap": 0.20586922706563876,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 115,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 1.5851097106933594,
+        "bbox_overlap": 0.1972604623681085,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 115,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3240,
+    "timestamp": 108.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3270,
+    "timestamp": 109.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 43.80221176147461,
+        "bbox_overlap": 0.1093893399933279,
+        "inside_fingertips": 4,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 94,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3300,
+    "timestamp": 110.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 3.69313907623291,
+        "bbox_overlap": 0.23107391917980025,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 108,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3330,
+    "timestamp": 111.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 4.638439178466797,
+        "bbox_overlap": 0.14958602764339546,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3360,
+    "timestamp": 112.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3390,
+    "timestamp": 113.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.11103460342985158,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.14201898664200976,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3420,
+    "timestamp": 114.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.12256755226897947,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 115,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3450,
+    "timestamp": 115.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.09895624164834474,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 115,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1380417789381275,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 115,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3480,
+    "timestamp": 116.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3510,
+    "timestamp": 117.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.15700397760182652,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 73,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3540,
+    "timestamp": 118.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.16940872107743163,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 108,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3570,
+    "timestamp": 119.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.12370791590676397,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 108,
+        "object_class": "yellow_cloth_candidate"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.14175648404063013,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 108,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3600,
+    "timestamp": 120.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 38.28658866882324,
+        "bbox_overlap": 0.2645966317384243,
+        "inside_fingertips": 5,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 126,
+        "object_class": "yellow_cloth_candidate"
+      }
+    ]
+  }
+]

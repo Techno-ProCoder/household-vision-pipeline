@@ -1,0 +1,462 @@
+bbox,class,class_id,confidence,detector,evidence,frame_id,timestamp,track_id,video_id
+"[164.0, 680.0, 458.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,0,0.0,1,cleaning_test
+"[377.0, 609.0, 480.0, 682.0]",yellow_cloth_candidate,-1,0.506,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,0,0.0,2,cleaning_test
+"[369.0, 524.0, 456.0, 582.0]",yellow_cloth_candidate,-1,0.491,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,0,0.0,3,cleaning_test
+"[114.0, 672.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,30,1.0,1,cleaning_test
+"[421.0, 521.0, 480.0, 576.0]",yellow_cloth_candidate,-1,0.483,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,30,1.0,4,cleaning_test
+"[112.91445922851562, 638.685791015625, 435.28948974609375, 847.7601928710938]",person,0,0.6559008955955505,yolo,,60,2.0,5,cleaning_test
+"[58.93356704711914, 518.932861328125, 122.82361602783203, 589.0569458007812]",cup,41,0.35291188955307007,yolo,,60,2.0,6,cleaning_test
+"[238.0, 684.0, 362.0, 848.0]",yellow_cloth_candidate,-1,0.625,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,60,2.0,7,cleaning_test
+"[128.0, 598.0, 448.0, 783.0]",yellow_cloth_candidate,-1,0.862,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,60,2.0,1,cleaning_test
+"[103.37370300292969, 615.0684204101562, 476.9318542480469, 847.6506958007812]",person,0,0.7070516347885132,yolo,,90,3.0,5,cleaning_test
+"[49.51061248779297, 500.2843017578125, 114.05999755859375, 563.8192749023438]",cup,41,0.5190666317939758,yolo,,90,3.0,6,cleaning_test
+"[47.930503845214844, 288.036376953125, 95.92213439941406, 346.70831298828125]",cup,41,0.47627729177474976,yolo,,90,3.0,8,cleaning_test
+"[134.0, 572.0, 460.0, 841.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,90,3.0,1,cleaning_test
+"[178.0, 588.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,120,4.0,1,cleaning_test
+"[384.0, 562.0, 480.0, 628.0]",yellow_cloth_candidate,-1,0.488,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,120,4.0,9,cleaning_test
+"[368.0, 476.0, 444.0, 530.0]",yellow_cloth_candidate,-1,0.485,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,120,4.0,10,cleaning_test
+"[180.0, 664.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,150,5.0,1,cleaning_test
+"[392.0, 582.0, 480.0, 642.0]",yellow_cloth_candidate,-1,0.478,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,150,5.0,9,cleaning_test
+"[382.0, 492.0, 444.0, 542.0]",yellow_cloth_candidate,-1,0.479,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,150,5.0,10,cleaning_test
+"[100.0, 684.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,180,6.0,1,cleaning_test
+"[398.0, 500.0, 470.0, 564.0]",yellow_cloth_candidate,-1,0.485,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,180,6.0,4,cleaning_test
+"[47.619075775146484, 610.7604370117188, 379.533203125, 847.6624145507812]",person,0,0.5447126626968384,yolo,,210,7.0,5,cleaning_test
+"[52.0, 612.0, 382.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,210,7.0,1,cleaning_test
+"[384.0, 513.0, 454.0, 569.0]",yellow_cloth_candidate,-1,0.486,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,210,7.0,3,cleaning_test
+"[208.0, 664.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.894,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,240,8.0,7,cleaning_test
+"[352.0, 603.0, 470.0, 687.0]",yellow_cloth_candidate,-1,0.516,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,240,8.0,2,cleaning_test
+"[344.0, 507.0, 442.0, 569.0]",yellow_cloth_candidate,-1,0.507,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,240,8.0,3,cleaning_test
+"[198.0, 702.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.868,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,270,9.0,7,cleaning_test
+"[391.0, 513.0, 480.0, 576.0]",yellow_cloth_candidate,-1,0.502,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,270,9.0,4,cleaning_test
+"[33.14820098876953, 292.5976257324219, 81.52351379394531, 353.6287536621094]",cup,41,0.4979577362537384,yolo,,300,10.0,8,cleaning_test
+"[90.0, 608.0, 400.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,300,10.0,1,cleaning_test
+"[41.105224609375, 293.7297058105469, 94.49325561523438, 358.96173095703125]",cup,41,0.40759655833244324,yolo,,330,11.0,8,cleaning_test
+"[130.0, 709.0, 194.0, 848.0]",yellow_cloth_candidate,-1,0.554,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,330,11.0,11,cleaning_test
+"[190.0, 599.0, 448.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,330,11.0,1,cleaning_test
+"[209.5109405517578, 592.8682861328125, 479.4444274902344, 847.6111450195312]",person,0,0.3643450140953064,yolo,,360,12.0,5,cleaning_test
+"[210.0, 596.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.928,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,360,12.0,1,cleaning_test
+"[380.0, 451.0, 458.0, 507.0]",yellow_cloth_candidate,-1,0.489,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,360,12.0,12,cleaning_test
+"[117.87674713134766, 675.0552978515625, 361.671630859375, 847.617919921875]",person,0,0.5867127180099487,yolo,,390,13.0,13,cleaning_test
+"[380.4137878417969, 602.3651123046875, 478.8439025878906, 840.7960205078125]",person,0,0.38394442200660706,yolo,,390,13.0,14,cleaning_test
+"[412.0, 604.0, 480.0, 703.0]",yellow_cloth_candidate,-1,0.488,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,390,13.0,2,cleaning_test
+"[194.0, 560.0, 412.0, 811.0]",yellow_cloth_candidate,-1,0.82,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,390,13.0,1,cleaning_test
+"[272.0, 483.0, 363.0, 527.0]",yellow_cloth_candidate,-1,0.485,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,390,13.0,15,cleaning_test
+"[232.0, 400.0, 318.0, 467.0]",yellow_cloth_candidate,-1,0.502,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,390,13.0,16,cleaning_test
+"[68.43600463867188, 626.7818603515625, 321.7320251464844, 847.5865478515625]",person,0,0.6027374863624573,yolo,,420,14.0,13,cleaning_test
+"[343.9574890136719, 557.85009765625, 479.5126037597656, 827.3028564453125]",person,0,0.4405613839626312,yolo,,420,14.0,14,cleaning_test
+"[375.0, 556.0, 480.0, 666.0]",yellow_cloth_candidate,-1,0.537,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,420,14.0,9,cleaning_test
+"[160.0, 523.0, 394.0, 732.0]",yellow_cloth_candidate,-1,0.828,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,420,14.0,1,cleaning_test
+"[164.0, 365.0, 268.0, 499.0]",yellow_cloth_candidate,-1,0.561,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,420,14.0,17,cleaning_test
+"[101.91504669189453, 623.7037353515625, 479.4178771972656, 847.6401977539062]",person,0,0.5399543046951294,yolo,,450,15.0,5,cleaning_test
+"[144.0, 548.0, 480.0, 773.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,450,15.0,1,cleaning_test
+"[188.0, 374.0, 290.0, 516.0]",yellow_cloth_candidate,-1,0.588,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,450,15.0,17,cleaning_test
+"[156.96954345703125, 659.8668823242188, 447.66680908203125, 847.946044921875]",person,0,0.4033440053462982,yolo,,480,16.0,5,cleaning_test
+"[142.0, 584.0, 472.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,480,16.0,1,cleaning_test
+"[308.0, 405.0, 416.0, 572.0]",yellow_cloth_candidate,-1,0.607,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,480,16.0,18,cleaning_test
+"[434.0, 296.0, 480.0, 346.0]",yellow_cloth_candidate,-1,0.478,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,480,16.0,19,cleaning_test
+"[89.23536682128906, 617.029296875, 445.633056640625, 847.643798828125]",person,0,0.5546885132789612,yolo,,510,17.0,5,cleaning_test
+"[276.0, 728.0, 370.0, 848.0]",yellow_cloth_candidate,-1,0.568,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,510,17.0,20,cleaning_test
+"[178.0, 556.0, 418.0, 802.0]",yellow_cloth_candidate,-1,0.769,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,510,17.0,1,cleaning_test
+"[175.37716674804688, 160.27406311035156, 204.40721130371094, 272.19866943359375]",bottle,39,0.6001318097114563,yolo,,540,18.0,21,cleaning_test
+"[418.13372802734375, 201.925537109375, 480.0, 338.4954833984375]",bottle,39,0.5226890444755554,yolo,,540,18.0,22,cleaning_test
+"[0.4646023213863373, 510.3984069824219, 250.5795135498047, 842.4237060546875]",chair,56,0.4380226731300354,yolo,,540,18.0,23,cleaning_test
+"[144.4700164794922, 597.0438842773438, 476.6460876464844, 847.7492065429688]",person,0,0.3758961856365204,yolo,,540,18.0,5,cleaning_test
+"[300.1902770996094, 455.598388671875, 367.0022888183594, 537.2493896484375]",cup,41,0.3627544343471527,yolo,,540,18.0,24,cleaning_test
+"[310.0, 737.0, 398.0, 848.0]",yellow_cloth_candidate,-1,0.513,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,540,18.0,20,cleaning_test
+"[264.0, 596.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.764,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,540,18.0,7,cleaning_test
+"[0.21697492897510529, 544.8362426757812, 193.75682067871094, 847.251953125]",chair,56,0.5467936992645264,yolo,,570,19.0,23,cleaning_test
+"[28.75348663330078, 362.19189453125, 86.6678237915039, 436.2955017089844]",cup,41,0.5019159317016602,yolo,,570,19.0,25,cleaning_test
+"[260.0784912109375, 166.69468688964844, 286.0650329589844, 282.3804626464844]",bottle,39,0.49929094314575195,yolo,,570,19.0,26,cleaning_test
+"[0.0, 309.8706359863281, 469.70513916015625, 809.064453125]",dining table,60,0.46163085103034973,yolo,,570,19.0,27,cleaning_test
+"[245.46754455566406, 266.7401428222656, 297.38336181640625, 392.4451904296875]",bottle,39,0.35868752002716064,yolo,,570,19.0,28,cleaning_test
+"[254.0, 705.0, 355.0, 848.0]",yellow_cloth_candidate,-1,0.598,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,570,19.0,29,cleaning_test
+"[194.0, 546.0, 380.0, 747.0]",yellow_cloth_candidate,-1,0.602,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,570,19.0,1,cleaning_test
+"[192.0, 321.0, 250.0, 369.0]",yellow_cloth_candidate,-1,0.48,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,570,19.0,30,cleaning_test
+"[337.5217590332031, 311.66912841796875, 414.18927001953125, 444.1976013183594]",cup,41,0.5616027116775513,yolo,,600,20.0,31,cleaning_test
+"[71.33574676513672, 558.1445922851562, 423.47576904296875, 847.5626220703125]",person,0,0.4545119106769562,yolo,,600,20.0,5,cleaning_test
+"[336.3163146972656, 190.31857299804688, 382.2994689941406, 316.56524658203125]",bottle,39,0.44233328104019165,yolo,,600,20.0,32,cleaning_test
+"[274.0, 689.0, 340.0, 807.0]",yellow_cloth_candidate,-1,0.519,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,600,20.0,29,cleaning_test
+"[222.0, 528.0, 394.0, 724.0]",yellow_cloth_candidate,-1,0.641,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,600,20.0,1,cleaning_test
+"[276.0, 354.0, 334.0, 408.0]",yellow_cloth_candidate,-1,0.485,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,600,20.0,33,cleaning_test
+"[374.4797058105469, 181.81900024414062, 431.31103515625, 319.22991943359375]",bottle,39,0.7132506370544434,yolo,,630,21.0,34,cleaning_test
+"[2.574685573577881, 347.4276123046875, 480.0, 845.21630859375]",dining table,60,0.5852662920951843,yolo,,630,21.0,27,cleaning_test
+"[133.49420166015625, 573.7042236328125, 477.0564880371094, 847.6149291992188]",person,0,0.5736982226371765,yolo,,630,21.0,5,cleaning_test
+"[383.0944519042969, 315.8030090332031, 479.3490905761719, 469.9730529785156]",cup,41,0.4448023736476898,yolo,,630,21.0,35,cleaning_test
+"[314.0, 707.0, 368.0, 781.0]",yellow_cloth_candidate,-1,0.49,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,630,21.0,36,cleaning_test
+"[270.0, 546.0, 450.0, 743.0]",yellow_cloth_candidate,-1,0.665,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,630,21.0,1,cleaning_test
+"[312.0, 362.0, 376.0, 422.0]",yellow_cloth_candidate,-1,0.493,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,630,21.0,37,cleaning_test
+"[381.4805908203125, 316.4493713378906, 479.8316650390625, 477.6773681640625]",cup,41,0.507321298122406,yolo,,660,22.0,35,cleaning_test
+"[1.72819185256958, 342.71112060546875, 480.0, 845.463623046875]",dining table,60,0.48633715510368347,yolo,,660,22.0,27,cleaning_test
+"[81.96598052978516, 591.808349609375, 425.5660400390625, 847.5653686523438]",person,0,0.4763353168964386,yolo,,660,22.0,5,cleaning_test
+"[381.9049072265625, 175.8610382080078, 442.20556640625, 320.064697265625]",bottle,39,0.3940187990665436,yolo,,660,22.0,34,cleaning_test
+"[162.0, 550.0, 428.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,660,22.0,7,cleaning_test
+"[308.0, 366.0, 380.0, 428.0]",yellow_cloth_candidate,-1,0.498,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,660,22.0,37,cleaning_test
+"[1.9597748517990112, 332.0030822753906, 480.0, 845.0819702148438]",dining table,60,0.7313784956932068,yolo,,690,23.0,27,cleaning_test
+"[106.05658721923828, 598.4908447265625, 461.18170166015625, 847.6344604492188]",person,0,0.6386871933937073,yolo,,690,23.0,5,cleaning_test
+"[149.56515502929688, 400.6452941894531, 204.70826721191406, 495.68621826171875]",cup,41,0.6315978765487671,yolo,,690,23.0,38,cleaning_test
+"[396.2632141113281, 308.2413330078125, 480.0, 469.6856689453125]",cup,41,0.45342352986335754,yolo,,690,23.0,35,cleaning_test
+"[301.05938720703125, 616.8276977539062, 462.5734558105469, 847.4110717773438]",person,0,0.36319106817245483,yolo,,690,23.0,14,cleaning_test
+"[186.0, 552.0, 434.0, 848.0]",yellow_cloth_candidate,-1,0.947,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,690,23.0,7,cleaning_test
+"[326.0, 357.0, 400.0, 418.0]",yellow_cloth_candidate,-1,0.5,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,690,23.0,37,cleaning_test
+"[2.2930874824523926, 335.48345947265625, 477.0420837402344, 848.0]",dining table,60,0.7243382930755615,yolo,,720,24.0,27,cleaning_test
+"[186.0, 548.0, 434.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,720,24.0,7,cleaning_test
+"[383.0, 362.0, 464.0, 422.0]",yellow_cloth_candidate,-1,0.503,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,720,24.0,39,cleaning_test
+"[2.3647515773773193, 352.9214782714844, 477.6679992675781, 848.0]",dining table,60,0.7023375034332275,yolo,,750,25.0,27,cleaning_test
+"[44.242427825927734, 186.01345825195312, 134.34727478027344, 261.11297607421875]",chair,56,0.4405595362186432,yolo,,750,25.0,40,cleaning_test
+"[274.0, 492.0, 384.0, 770.0]",yellow_cloth_candidate,-1,0.621,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,750,25.0,1,cleaning_test
+"[5.620022773742676, 506.7240295410156, 480.0, 847.3570556640625]",person,0,0.8699557781219482,yolo,,780,26.0,5,cleaning_test
+"[256.0588073730469, 333.5126953125, 368.05462646484375, 380.6624450683594]",chair,56,0.505435049533844,yolo,,780,26.0,41,cleaning_test
+"[3.118215322494507, 357.44293212890625, 479.4801025390625, 842.177490234375]",dining table,60,0.47655704617500305,yolo,,780,26.0,27,cleaning_test
+"[238.19735717773438, 191.9580841064453, 286.8363952636719, 278.0105285644531]",chair,56,0.3959495723247528,yolo,,780,26.0,42,cleaning_test
+"[323.1987609863281, 189.16542053222656, 379.4994201660156, 274.5763244628906]",chair,56,0.37559330463409424,yolo,,780,26.0,43,cleaning_test
+"[316.0, 572.0, 348.0, 655.0]",yellow_cloth_candidate,-1,0.475,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,780,26.0,44,cleaning_test
+"[130.0, 508.0, 304.0, 737.0]",yellow_cloth_candidate,-1,0.886,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,780,26.0,45,cleaning_test
+"[247.78067016601562, 196.7422332763672, 297.5954284667969, 273.43890380859375]",chair,56,0.5756520628929138,yolo,,810,27.0,42,cleaning_test
+"[108.95880126953125, 590.0060424804688, 467.4272766113281, 847.5943603515625]",person,0,0.5486209392547607,yolo,,810,27.0,5,cleaning_test
+"[98.6900863647461, 194.41693115234375, 163.8286895751953, 265.3315734863281]",chair,56,0.46314093470573425,yolo,,810,27.0,46,cleaning_test
+"[293.0355529785156, 334.86334228515625, 414.629638671875, 384.5013427734375]",chair,56,0.4431626498699188,yolo,,810,27.0,41,cleaning_test
+"[333.1673889160156, 180.87484741210938, 393.83514404296875, 269.2545166015625]",chair,56,0.42774415016174316,yolo,,810,27.0,43,cleaning_test
+"[127.5523452758789, 184.75723266601562, 240.26527404785156, 268.67572021484375]",dining table,60,0.359089195728302,yolo,,810,27.0,47,cleaning_test
+"[252.0, 665.0, 328.0, 772.0]",yellow_cloth_candidate,-1,0.494,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,810,27.0,29,cleaning_test
+"[186.0, 558.0, 462.0, 782.0]",yellow_cloth_candidate,-1,0.923,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,810,27.0,7,cleaning_test
+"[92.16092681884766, 593.9544677734375, 463.7765197753906, 847.3821411132812]",person,0,0.6661515235900879,yolo,,840,28.0,5,cleaning_test
+"[276.1582946777344, 164.447998046875, 332.6369934082031, 253.5733642578125]",chair,56,0.6436047554016113,yolo,,840,28.0,48,cleaning_test
+"[317.47027587890625, 318.9202880859375, 452.4613037109375, 374.9654846191406]",chair,56,0.49375492334365845,yolo,,840,28.0,41,cleaning_test
+"[122.61986541748047, 171.64584350585938, 184.78741455078125, 244.4562225341797]",chair,56,0.4163002669811249,yolo,,840,28.0,49,cleaning_test
+"[401.6239013671875, 172.5342559814453, 480.0, 318.8496398925781]",chair,56,0.37862351536750793,yolo,,840,28.0,50,cleaning_test
+"[226.0, 687.0, 332.0, 815.0]",yellow_cloth_candidate,-1,0.558,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,840,28.0,29,cleaning_test
+"[154.0, 551.0, 450.0, 793.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,840,28.0,7,cleaning_test
+"[276.0245056152344, 168.93951416015625, 328.7953796386719, 257.6690368652344]",chair,56,0.6288660764694214,yolo,,870,29.0,48,cleaning_test
+"[117.45433044433594, 640.65673828125, 440.9537048339844, 847.877685546875]",person,0,0.5773530602455139,yolo,,870,29.0,5,cleaning_test
+"[323.19244384765625, 325.8020935058594, 456.8291015625, 380.7405700683594]",chair,56,0.4778915345668793,yolo,,870,29.0,41,cleaning_test
+"[402.4131774902344, 174.44287109375, 480.0, 340.56463623046875]",chair,56,0.41229233145713806,yolo,,870,29.0,50,cleaning_test
+"[204.0, 723.0, 310.0, 848.0]",yellow_cloth_candidate,-1,0.564,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,870,29.0,29,cleaning_test
+"[120.0, 570.0, 464.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,870,29.0,7,cleaning_test
+"[225.76239013671875, 190.1632537841797, 276.194091796875, 256.846923828125]",chair,56,0.5767396688461304,yolo,,900,30.0,51,cleaning_test
+"[103.41631317138672, 590.9401245117188, 475.6036071777344, 847.5429077148438]",person,0,0.5098831653594971,yolo,,900,30.0,5,cleaning_test
+"[198.82566833496094, 357.2775573730469, 480.0, 846.019287109375]",dining table,60,0.5039540529251099,yolo,,900,30.0,27,cleaning_test
+"[328.00665283203125, 320.6100158691406, 460.3686218261719, 365.25018310546875]",chair,56,0.4049815535545349,yolo,,900,30.0,41,cleaning_test
+"[129.5955047607422, 179.94444274902344, 202.2213134765625, 252.9658966064453]",chair,56,0.3850955069065094,yolo,,900,30.0,49,cleaning_test
+"[210.0, 709.0, 354.0, 848.0]",yellow_cloth_candidate,-1,0.605,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,900,30.0,29,cleaning_test
+"[184.0, 552.0, 480.0, 811.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,900,30.0,7,cleaning_test
+"[21.91276741027832, 529.0856323242188, 477.7486877441406, 847.4466552734375]",person,0,0.5319188833236694,yolo,,930,31.0,5,cleaning_test
+"[189.04391479492188, 356.7913513183594, 479.9117736816406, 846.6043701171875]",dining table,60,0.46255093812942505,yolo,,930,31.0,27,cleaning_test
+"[115.68362426757812, 194.7710418701172, 173.89312744140625, 262.044189453125]",chair,56,0.36791273951530457,yolo,,930,31.0,46,cleaning_test
+"[220.0, 607.0, 338.0, 766.0]",yellow_cloth_candidate,-1,0.604,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,930,31.0,52,cleaning_test
+"[196.0, 502.0, 458.0, 724.0]",yellow_cloth_candidate,-1,0.859,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,930,31.0,7,cleaning_test
+"[10.03288459777832, 534.3207397460938, 476.6697082519531, 847.5023803710938]",person,0,0.6367074847221375,yolo,,960,32.0,5,cleaning_test
+"[142.70779418945312, 326.1315612792969, 278.3171691894531, 400.5391540527344]",chair,56,0.5243585109710693,yolo,,960,32.0,53,cleaning_test
+"[58.53669357299805, 314.34942626953125, 477.3725891113281, 816.3882446289062]",dining table,60,0.47049975395202637,yolo,,960,32.0,27,cleaning_test
+"[208.0, 504.0, 480.0, 763.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,960,32.0,7,cleaning_test
+"[106.76985168457031, 326.3642272949219, 243.22178649902344, 434.8861999511719]",chair,56,0.7580727338790894,yolo,,990,33.0,53,cleaning_test
+"[79.08517456054688, 618.838134765625, 432.0277099609375, 847.6952514648438]",person,0,0.6971357464790344,yolo,,990,33.0,13,cleaning_test
+"[61.872371673583984, 271.4604187011719, 479.5441589355469, 731.74951171875]",dining table,60,0.4235095977783203,yolo,,990,33.0,27,cleaning_test
+"[407.48602294921875, 411.7943420410156, 479.8985290527344, 543.2384033203125]",bowl,45,0.38615134358406067,yolo,,990,33.0,54,cleaning_test
+"[449.6238708496094, 329.5111083984375, 479.9704895019531, 393.0289306640625]",bottle,39,0.359682559967041,yolo,,990,33.0,55,cleaning_test
+"[300.0, 561.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,990,33.0,7,cleaning_test
+"[32.175071716308594, 355.2803649902344, 189.11009216308594, 508.0252685546875]",chair,56,0.7878797054290771,yolo,,1020,34.0,56,cleaning_test
+"[0.0, 298.5195007324219, 480.0, 843.8994750976562]",dining table,60,0.7213010787963867,yolo,,1020,34.0,27,cleaning_test
+"[107.86239624023438, 650.855712890625, 421.2370300292969, 847.6797485351562]",person,0,0.42425647377967834,yolo,,1020,34.0,13,cleaning_test
+"[140.0, 584.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1020,34.0,7,cleaning_test
+"[79.59673309326172, 540.593017578125, 475.5352783203125, 847.4628295898438]",person,0,0.6556426882743835,yolo,,1050,35.0,5,cleaning_test
+"[0.2566511332988739, 367.7269592285156, 163.98513793945312, 581.5988159179688]",chair,56,0.5480130910873413,yolo,,1050,35.0,56,cleaning_test
+"[375.6294860839844, 342.01287841796875, 422.0951232910156, 399.36126708984375]",cup,41,0.40592241287231445,yolo,,1050,35.0,57,cleaning_test
+"[174.0, 519.0, 448.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1050,35.0,7,cleaning_test
+"[32.112247467041016, 269.9161071777344, 480.0, 846.7365112304688]",dining table,60,0.5762432217597961,yolo,,1080,36.0,27,cleaning_test
+"[72.6535415649414, 586.1395874023438, 399.5178527832031, 847.6609497070312]",person,0,0.5745806694030762,yolo,,1080,36.0,5,cleaning_test
+"[376.658203125, 318.1060485839844, 421.21307373046875, 371.53704833984375]",cup,41,0.3998759388923645,yolo,,1080,36.0,57,cleaning_test
+"[0.46498674154281616, 286.28961181640625, 182.18832397460938, 647.2962036132812]",chair,56,0.37040841579437256,yolo,,1080,36.0,56,cleaning_test
+"[296.0, 534.0, 480.0, 828.0]",yellow_cloth_candidate,-1,0.947,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1080,36.0,7,cleaning_test
+"[6.1832594871521, 283.1897888183594, 479.502197265625, 845.777099609375]",dining table,60,0.768727719783783,yolo,,1110,37.0,27,cleaning_test
+"[325.1624450683594, 333.3966979980469, 375.277587890625, 391.2034606933594]",cup,41,0.6322621703147888,yolo,,1110,37.0,58,cleaning_test
+"[0.0, 418.69757080078125, 127.28030395507812, 754.2350463867188]",chair,56,0.45736557245254517,yolo,,1110,37.0,56,cleaning_test
+"[104.0, 642.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1110,37.0,7,cleaning_test
+"[73.6857681274414, 293.0879821777344, 477.6903991699219, 846.5221557617188]",dining table,60,0.5435690879821777,yolo,,1140,38.0,27,cleaning_test
+"[126.0, 579.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1140,38.0,7,cleaning_test
+"[252.56060791015625, 630.209716796875, 422.06939697265625, 847.7313232421875]",bottle,39,0.4916270077228546,yolo,,1170,39.0,59,cleaning_test
+"[350.57147216796875, 631.7686767578125, 479.318603515625, 847.7588500976562]",person,0,0.3952459990978241,yolo,,1170,39.0,14,cleaning_test
+"[284.76483154296875, 337.8176574707031, 323.28369140625, 389.6812438964844]",cup,41,0.3691045343875885,yolo,,1170,39.0,60,cleaning_test
+"[220.0, 550.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1170,39.0,7,cleaning_test
+"[234.1626434326172, 645.4717407226562, 478.98077392578125, 847.6646118164062]",person,0,0.6785068511962891,yolo,,1200,40.0,14,cleaning_test
+"[256.1800231933594, 337.33929443359375, 294.3767395019531, 391.76385498046875]",cup,41,0.5914713740348816,yolo,,1200,40.0,61,cleaning_test
+"[94.6396713256836, 300.6642761230469, 480.0, 844.6041870117188]",dining table,60,0.4820918142795563,yolo,,1200,40.0,27,cleaning_test
+"[311.94293212890625, 385.80535888671875, 479.9388122558594, 498.020751953125]",bowl,45,0.4115736186504364,yolo,,1200,40.0,62,cleaning_test
+"[228.0, 580.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1200,40.0,7,cleaning_test
+"[250.00755310058594, 338.6611328125, 288.1383361816406, 390.9761657714844]",cup,41,0.4635995626449585,yolo,,1230,41.0,61,cleaning_test
+"[186.0, 625.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1230,41.0,7,cleaning_test
+"[230.0, 568.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1260,42.0,7,cleaning_test
+"[0.0, 535.8291015625, 246.5574493408203, 847.288818359375]",person,0,0.7803829312324524,yolo,,1290,43.0,5,cleaning_test
+"[276.17315673828125, 581.7960815429688, 479.8404846191406, 847.64697265625]",person,0,0.5258326530456543,yolo,,1290,43.0,14,cleaning_test
+"[0.0, 278.2648620605469, 479.1353759765625, 844.7874145507812]",dining table,60,0.453490287065506,yolo,,1290,43.0,27,cleaning_test
+"[220.0, 520.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1290,43.0,7,cleaning_test
+"[0.13871504366397858, 502.9668884277344, 179.44854736328125, 744.5538940429688]",person,0,0.7126774191856384,yolo,,1320,44.0,5,cleaning_test
+"[330.92633056640625, 580.641357421875, 479.4383544921875, 847.2401733398438]",person,0,0.6941214799880981,yolo,,1320,44.0,14,cleaning_test
+"[204.6183624267578, 348.2655334472656, 354.57733154296875, 432.0599670410156]",bowl,45,0.5870468020439148,yolo,,1320,44.0,63,cleaning_test
+"[3.3092925548553467, 258.8028869628906, 477.17950439453125, 843.301025390625]",dining table,60,0.4237310290336609,yolo,,1320,44.0,27,cleaning_test
+"[460.0, 655.0, 480.0, 747.0]",yellow_cloth_candidate,-1,0.475,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1320,44.0,64,cleaning_test
+"[252.0, 521.0, 480.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1320,44.0,7,cleaning_test
+"[216.7438507080078, 592.9847412109375, 465.8399963378906, 847.7119140625]",person,0,0.39896827936172485,yolo,,1350,45.0,14,cleaning_test
+"[230.4344024658203, 136.4595489501953, 257.88128662109375, 182.72694396972656]",bottle,39,0.38026419281959534,yolo,,1350,45.0,65,cleaning_test
+"[116.0, 498.0, 424.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1350,45.0,7,cleaning_test
+"[161.2423858642578, 581.5508422851562, 415.6222229003906, 847.481689453125]",person,0,0.37737908959388733,yolo,,1380,46.0,13,cleaning_test
+"[0.0, 413.7377014160156, 192.3874053955078, 649.2474975585938]",person,0,0.37456512451171875,yolo,,1380,46.0,5,cleaning_test
+"[56.0, 500.0, 374.0, 802.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1380,46.0,7,cleaning_test
+"[0.0, 546.7677612304688, 206.40077209472656, 846.6271362304688]",person,0,0.5586528778076172,yolo,,1410,47.0,66,cleaning_test
+"[164.2754669189453, 385.07342529296875, 315.037841796875, 469.02679443359375]",bowl,45,0.4351981580257416,yolo,,1410,47.0,67,cleaning_test
+"[72.0, 513.0, 370.0, 836.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1410,47.0,7,cleaning_test
+"[2.7664504051208496, 593.6825561523438, 403.698974609375, 847.6223754882812]",person,0,0.7627654075622559,yolo,,1440,48.0,13,cleaning_test
+"[90.0, 698.0, 233.0, 848.0]",yellow_cloth_candidate,-1,0.577,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1440,48.0,68,cleaning_test
+"[10.0, 522.0, 312.0, 803.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1440,48.0,7,cleaning_test
+"[39.89348220825195, 632.126708984375, 337.3700256347656, 847.7300415039062]",person,0,0.5229339003562927,yolo,,1470,49.0,13,cleaning_test
+"[55.528133392333984, 393.850341796875, 103.80857849121094, 450.41644287109375]",cup,41,0.44641056656837463,yolo,,1470,49.0,69,cleaning_test
+"[0.516529381275177, 268.8671875, 57.79444885253906, 365.210205078125]",cup,41,0.36119553446769714,yolo,,1470,49.0,70,cleaning_test
+"[146.9792938232422, 408.3635559082031, 303.6358642578125, 500.5741271972656]",bowl,45,0.356436163187027,yolo,,1470,49.0,67,cleaning_test
+"[136.0, 757.0, 210.0, 848.0]",yellow_cloth_candidate,-1,0.524,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1470,49.0,71,cleaning_test
+"[0.0, 570.0, 310.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1470,49.0,7,cleaning_test
+"[0.5058162212371826, 331.1170349121094, 479.2577209472656, 843.326904296875]",dining table,60,0.45917925238609314,yolo,,1500,50.0,27,cleaning_test
+"[84.0, 580.0, 424.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1500,50.0,7,cleaning_test
+"[2.504033088684082, 531.2855834960938, 473.4661865234375, 847.3267822265625]",person,0,0.8903026580810547,yolo,,1530,51.0,13,cleaning_test
+"[204.0, 602.0, 276.0, 659.0]",yellow_cloth_candidate,-1,0.48,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1530,51.0,72,cleaning_test
+"[96.0, 476.0, 352.0, 678.0]",yellow_cloth_candidate,-1,0.822,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1530,51.0,73,cleaning_test
+"[23.640676498413086, 612.9702758789062, 372.6470642089844, 847.6557006835938]",person,0,0.5881101489067078,yolo,,1560,52.0,13,cleaning_test
+"[150.0, 729.0, 244.0, 848.0]",yellow_cloth_candidate,-1,0.537,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1560,52.0,71,cleaning_test
+"[10.0, 520.0, 344.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1560,52.0,7,cleaning_test
+"[256.9667663574219, 533.0502319335938, 479.8309326171875, 847.7216796875]",person,0,0.5863582491874695,yolo,,1590,53.0,14,cleaning_test
+"[116.0, 475.0, 374.0, 678.0]",yellow_cloth_candidate,-1,0.917,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1590,53.0,73,cleaning_test
+"[50.0, 614.0, 414.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1620,54.0,7,cleaning_test
+"[275.9906311035156, 546.442626953125, 478.7734069824219, 847.5449829101562]",person,0,0.7031593322753906,yolo,,1650,55.0,14,cleaning_test
+"[0.7333121299743652, 539.63525390625, 268.6136779785156, 847.1729125976562]",person,0,0.5609332323074341,yolo,,1650,55.0,66,cleaning_test
+"[0.0, 449.012451171875, 463.5104064941406, 844.3065795898438]",dining table,60,0.36923834681510925,yolo,,1650,55.0,27,cleaning_test
+"[0.053368669003248215, 201.3048858642578, 54.68468475341797, 309.2121276855469]",chair,56,0.3592228591442108,yolo,,1650,55.0,74,cleaning_test
+"[144.0, 486.0, 384.0, 651.0]",yellow_cloth_candidate,-1,0.801,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1650,55.0,73,cleaning_test
+"[2.5260865688323975, 531.9865112304688, 477.40203857421875, 847.183349609375]",person,0,0.8534228205680847,yolo,,1680,56.0,13,cleaning_test
+"[114.0, 467.0, 376.0, 663.0]",yellow_cloth_candidate,-1,0.893,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1680,56.0,73,cleaning_test
+"[72.65619659423828, 654.891357421875, 392.9786071777344, 847.8082275390625]",person,0,0.4789789915084839,yolo,,1710,57.0,13,cleaning_test
+"[195.0, 779.0, 237.0, 848.0]",yellow_cloth_candidate,-1,0.476,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1710,57.0,75,cleaning_test
+"[21.0, 536.0, 398.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1710,57.0,7,cleaning_test
+"[3.7686545848846436, 519.4771728515625, 477.92877197265625, 847.32373046875]",person,0,0.8348945379257202,yolo,,1740,58.0,66,cleaning_test
+"[108.0, 460.0, 378.0, 654.0]",yellow_cloth_candidate,-1,0.934,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1740,58.0,73,cleaning_test
+"[245.62838745117188, 503.5821533203125, 478.8583984375, 847.3461303710938]",person,0,0.7934205532073975,yolo,,1770,59.0,14,cleaning_test
+"[0.5374600887298584, 494.2790832519531, 246.85830688476562, 847.2720336914062]",person,0,0.6228834986686707,yolo,,1770,59.0,66,cleaning_test
+"[116.0, 435.0, 362.0, 598.0]",yellow_cloth_candidate,-1,0.838,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1770,59.0,73,cleaning_test
+"[61.69367599487305, 634.0886840820312, 375.48822021484375, 847.754638671875]",person,0,0.6909492611885071,yolo,,1800,60.0,13,cleaning_test
+"[193.0, 746.0, 246.0, 820.0]",yellow_cloth_candidate,-1,0.485,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1800,60.0,76,cleaning_test
+"[42.0, 532.0, 386.0, 819.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1800,60.0,7,cleaning_test
+"[47.8126220703125, 609.7723388671875, 396.4186096191406, 847.70947265625]",person,0,0.8475953340530396,yolo,,1830,61.0,13,cleaning_test
+"[206.0, 715.0, 253.0, 781.0]",yellow_cloth_candidate,-1,0.478,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1830,61.0,77,cleaning_test
+"[70.0, 524.0, 390.0, 786.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1830,61.0,7,cleaning_test
+"[3.5218162536621094, 536.7347412109375, 476.1414489746094, 847.347900390625]",person,0,0.7875171303749084,yolo,,1860,62.0,13,cleaning_test
+"[104.0, 480.0, 358.0, 649.0]",yellow_cloth_candidate,-1,0.862,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1860,62.0,73,cleaning_test
+"[4.288917064666748, 546.18701171875, 475.9493408203125, 847.4420776367188]",person,0,0.5470107793807983,yolo,,1890,63.0,13,cleaning_test
+"[82.0, 479.0, 340.0, 654.0]",yellow_cloth_candidate,-1,0.874,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1890,63.0,73,cleaning_test
+"[2.0409481525421143, 567.88818359375, 479.2091369628906, 847.6805419921875]",person,0,0.751213014125824,yolo,,1920,64.0,13,cleaning_test
+"[81.21102142333984, 391.6628723144531, 233.5415802001953, 470.6738586425781]",bowl,45,0.5292669534683228,yolo,,1920,64.0,78,cleaning_test
+"[60.0, 488.0, 310.0, 704.0]",yellow_cloth_candidate,-1,0.919,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1920,64.0,73,cleaning_test
+"[37.060951232910156, 549.6558837890625, 477.86309814453125, 847.544677734375]",person,0,0.5176104307174683,yolo,,1950,65.0,13,cleaning_test
+"[266.1505432128906, 559.4697875976562, 478.8798522949219, 847.830322265625]",person,0,0.3548277020454407,yolo,,1950,65.0,14,cleaning_test
+"[160.0, 491.0, 398.0, 656.0]",yellow_cloth_candidate,-1,0.812,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1950,65.0,73,cleaning_test
+"[0.0, 550.2002563476562, 154.38352966308594, 847.6527099609375]",person,0,0.7021838426589966,yolo,,1980,66.0,66,cleaning_test
+"[256.8673095703125, 594.9130859375, 480.0, 847.5764770507812]",person,0,0.4543266296386719,yolo,,1980,66.0,14,cleaning_test
+"[162.74085998535156, 404.7525634765625, 314.5938415527344, 489.6452331542969]",bowl,45,0.3826186954975128,yolo,,1980,66.0,67,cleaning_test
+"[70.84639739990234, 397.0265808105469, 117.87448120117188, 448.69171142578125]",cup,41,0.3517932593822479,yolo,,1980,66.0,69,cleaning_test
+"[150.0, 512.0, 394.0, 747.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,1980,66.0,7,cleaning_test
+"[0.2080927938222885, 540.3095703125, 166.3697509765625, 840.6973876953125]",person,0,0.4882960617542267,yolo,,2010,67.0,66,cleaning_test
+"[238.8263397216797, 574.0471801757812, 463.9739685058594, 847.6135864257812]",person,0,0.445963054895401,yolo,,2010,67.0,14,cleaning_test
+"[0.0, 345.6863098144531, 478.92938232421875, 846.1920776367188]",dining table,60,0.37699249386787415,yolo,,2010,67.0,27,cleaning_test
+"[132.0, 504.0, 368.0, 775.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2010,67.0,7,cleaning_test
+"[0.0, 431.85552978515625, 213.6978759765625, 847.5767211914062]",person,0,0.6103994846343994,yolo,,2040,68.0,66,cleaning_test
+"[92.0, 513.0, 318.0, 806.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2040,68.0,7,cleaning_test
+"[76.47196960449219, 603.2412719726562, 417.2759704589844, 847.6469116210938]",person,0,0.6509476900100708,yolo,,2070,69.0,13,cleaning_test
+"[52.0, 552.0, 212.0, 785.0]",yellow_cloth_candidate,-1,0.818,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2070,69.0,7,cleaning_test
+"[159.71923828125, 622.3731689453125, 480.0, 847.7440795898438]",person,0,0.4505953788757324,yolo,,2100,70.0,14,cleaning_test
+"[65.0, 543.0, 284.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2100,70.0,7,cleaning_test
+"[5.980285167694092, 561.5381469726562, 469.2774353027344, 847.3753051757812]",person,0,0.7082725167274475,yolo,,2130,71.0,13,cleaning_test
+"[172.15863037109375, 392.18511962890625, 210.10488891601562, 436.7726745605469]",cup,41,0.5958026647567749,yolo,,2130,71.0,79,cleaning_test
+"[152.0, 504.0, 376.0, 751.0]",yellow_cloth_candidate,-1,0.773,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2130,71.0,73,cleaning_test
+"[0.0, 546.1926879882812, 468.2751159667969, 847.6851806640625]",person,0,0.6643282175064087,yolo,,2160,72.0,13,cleaning_test
+"[154.62094116210938, 410.90106201171875, 197.89266967773438, 465.7625732421875]",cup,41,0.5730291604995728,yolo,,2160,72.0,80,cleaning_test
+"[238.32955932617188, 411.3624267578125, 399.85455322265625, 494.6747131347656]",bowl,45,0.5050300359725952,yolo,,2160,72.0,81,cleaning_test
+"[192.0, 597.0, 268.0, 711.0]",yellow_cloth_candidate,-1,0.519,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2160,72.0,72,cleaning_test
+"[82.0, 496.0, 332.0, 661.0]",yellow_cloth_candidate,-1,0.688,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2160,72.0,73,cleaning_test
+"[146.66807556152344, 381.7048034667969, 194.51950073242188, 436.5079040527344]",cup,41,0.47070473432540894,yolo,,2190,73.0,82,cleaning_test
+"[0.0, 507.29229736328125, 480.0, 847.1583862304688]",person,0,0.4419793486595154,yolo,,2190,73.0,13,cleaning_test
+"[233.55221557617188, 383.60345458984375, 389.51190185546875, 462.5380859375]",bowl,45,0.3581050932407379,yolo,,2190,73.0,81,cleaning_test
+"[258.0, 583.0, 317.0, 704.0]",yellow_cloth_candidate,-1,0.512,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2190,73.0,83,cleaning_test
+"[146.0, 480.0, 391.0, 628.0]",yellow_cloth_candidate,-1,0.683,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2190,73.0,73,cleaning_test
+"[2.458024024963379, 534.0557250976562, 477.7452697753906, 847.4844970703125]",person,0,0.621303141117096,yolo,,2220,74.0,13,cleaning_test
+"[274.5154113769531, 369.45660400390625, 437.33453369140625, 450.0852355957031]",bowl,45,0.4866348206996918,yolo,,2220,74.0,81,cleaning_test
+"[299.37945556640625, 557.56884765625, 479.9771728515625, 847.5782470703125]",person,0,0.4130106568336487,yolo,,2220,74.0,14,cleaning_test
+"[168.0, 476.0, 446.0, 714.0]",yellow_cloth_candidate,-1,0.84,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2220,74.0,73,cleaning_test
+"[0.0, 352.0, 92.0, 386.0]",yellow_cloth_candidate,-1,0.483,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2220,74.0,84,cleaning_test
+"[301.7660827636719, 383.6146545410156, 473.834228515625, 472.0749206542969]",bowl,45,0.6152488589286804,yolo,,2250,75.0,81,cleaning_test
+"[6.025606632232666, 521.8419189453125, 479.44635009765625, 847.4368896484375]",person,0,0.6066614985466003,yolo,,2250,75.0,13,cleaning_test
+"[224.62722778320312, 387.9818115234375, 274.9151611328125, 446.4508361816406]",cup,41,0.4896760582923889,yolo,,2250,75.0,85,cleaning_test
+"[0.0, 328.97564697265625, 479.4335632324219, 843.2730712890625]",dining table,60,0.4523199796676636,yolo,,2250,75.0,27,cleaning_test
+"[2.5484840869903564, 563.2640991210938, 238.80929565429688, 847.6053466796875]",person,0,0.35434556007385254,yolo,,2250,75.0,66,cleaning_test
+"[246.0, 615.0, 298.0, 687.0]",yellow_cloth_candidate,-1,0.489,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2250,75.0,83,cleaning_test
+"[120.0, 484.0, 320.0, 688.0]",yellow_cloth_candidate,-1,0.732,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2250,75.0,73,cleaning_test
+"[0.0, 368.0, 110.0, 406.0]",yellow_cloth_candidate,-1,0.496,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2250,75.0,86,cleaning_test
+"[15.295882225036621, 515.2340698242188, 478.1335144042969, 847.0796508789062]",person,0,0.6076512336730957,yolo,,2280,76.0,13,cleaning_test
+"[340.0781555175781, 388.9422302246094, 479.644287109375, 486.97735595703125]",bowl,45,0.6050914525985718,yolo,,2280,76.0,81,cleaning_test
+"[80.32533264160156, 256.9237060546875, 160.9668426513672, 369.9064025878906]",cup,41,0.475475937128067,yolo,,2280,76.0,87,cleaning_test
+"[264.9533386230469, 393.126953125, 326.7062072753906, 463.13568115234375]",cup,41,0.4034128189086914,yolo,,2280,76.0,88,cleaning_test
+"[249.0, 596.0, 296.0, 670.0]",yellow_cloth_candidate,-1,0.486,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2280,76.0,83,cleaning_test
+"[146.0, 467.0, 368.0, 641.0]",yellow_cloth_candidate,-1,0.688,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2280,76.0,73,cleaning_test
+"[28.0, 345.0, 144.0, 406.0]",yellow_cloth_candidate,-1,0.52,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2280,76.0,86,cleaning_test
+"[49.42293930053711, 517.0479736328125, 479.4609680175781, 847.6444702148438]",person,0,0.7365273833274841,yolo,,2310,77.0,13,cleaning_test
+"[341.15020751953125, 370.8310852050781, 479.6883239746094, 459.9117126464844]",bowl,45,0.6132799983024597,yolo,,2310,77.0,81,cleaning_test
+"[252.0, 575.0, 308.0, 687.0]",yellow_cloth_candidate,-1,0.497,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2310,77.0,83,cleaning_test
+"[170.0, 466.0, 400.0, 638.0]",yellow_cloth_candidate,-1,0.71,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2310,77.0,73,cleaning_test
+"[50.0, 321.0, 158.0, 379.0]",yellow_cloth_candidate,-1,0.523,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2310,77.0,89,cleaning_test
+"[302.1737060546875, 402.3444519042969, 356.16455078125, 472.3931579589844]",cup,41,0.8339260220527649,yolo,,2340,78.0,90,cleaning_test
+"[16.57211685180664, 518.5699462890625, 471.7781066894531, 847.3452758789062]",person,0,0.5918077826499939,yolo,,2340,78.0,13,cleaning_test
+"[251.1908416748047, 526.2940673828125, 479.6393737792969, 847.4021606445312]",person,0,0.5905375480651855,yolo,,2340,78.0,14,cleaning_test
+"[0.0, 328.3110656738281, 479.24700927734375, 848.0]",dining table,60,0.41905292868614197,yolo,,2340,78.0,27,cleaning_test
+"[250.0, 567.0, 298.0, 656.0]",yellow_cloth_candidate,-1,0.491,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2340,78.0,83,cleaning_test
+"[152.0, 467.0, 376.0, 632.0]",yellow_cloth_candidate,-1,0.676,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2340,78.0,73,cleaning_test
+"[60.0, 377.0, 175.0, 417.0]",yellow_cloth_candidate,-1,0.497,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2340,78.0,91,cleaning_test
+"[3.9568586349487305, 549.4915771484375, 456.4319763183594, 847.5067749023438]",person,0,0.8663801550865173,yolo,,2370,79.0,13,cleaning_test
+"[319.7712097167969, 419.47528076171875, 374.6309509277344, 490.5478820800781]",cup,41,0.8142088651657104,yolo,,2370,79.0,92,cleaning_test
+"[149.0, 648.0, 204.0, 729.0]",yellow_cloth_candidate,-1,0.497,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2370,79.0,93,cleaning_test
+"[34.0, 508.0, 242.0, 625.0]",yellow_cloth_candidate,-1,0.7,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2370,79.0,94,cleaning_test
+"[58.0, 364.0, 182.0, 446.0]",yellow_cloth_candidate,-1,0.549,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2370,79.0,91,cleaning_test
+"[31.144439697265625, 537.5858154296875, 477.2436828613281, 847.2940673828125]",person,0,0.828288197517395,yolo,,2400,80.0,13,cleaning_test
+"[10.739307403564453, 289.9179382324219, 102.7843017578125, 406.05389404296875]",cup,41,0.5457766056060791,yolo,,2400,80.0,95,cleaning_test
+"[0.7385725975036621, 362.82452392578125, 479.9500732421875, 838.4086303710938]",dining table,60,0.537339448928833,yolo,,2400,80.0,27,cleaning_test
+"[221.2649383544922, 415.31475830078125, 277.5914001464844, 475.08563232421875]",cup,41,0.37165316939353943,yolo,,2400,80.0,96,cleaning_test
+"[214.0, 610.0, 274.0, 715.0]",yellow_cloth_candidate,-1,0.51,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2400,80.0,72,cleaning_test
+"[98.0, 500.0, 298.0, 691.0]",yellow_cloth_candidate,-1,0.714,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2400,80.0,94,cleaning_test
+"[0.0, 372.0, 92.0, 452.0]",yellow_cloth_candidate,-1,0.521,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2400,80.0,97,cleaning_test
+"[41.44767379760742, 519.00341796875, 480.0, 847.2980346679688]",person,0,0.7926689386367798,yolo,,2430,81.0,13,cleaning_test
+"[0.0, 344.80810546875, 477.439697265625, 840.8529052734375]",dining table,60,0.5163506865501404,yolo,,2430,81.0,27,cleaning_test
+"[89.64277648925781, 380.2001037597656, 139.71604919433594, 434.71160888671875]",cup,41,0.37719491124153137,yolo,,2430,81.0,98,cleaning_test
+"[262.0, 595.0, 322.0, 686.0]",yellow_cloth_candidate,-1,0.504,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2430,81.0,99,cleaning_test
+"[152.0, 467.0, 360.0, 652.0]",yellow_cloth_candidate,-1,0.721,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2430,81.0,73,cleaning_test
+"[20.13294219970703, 547.2576904296875, 478.9416198730469, 847.3798828125]",person,0,0.6249985694885254,yolo,,2460,82.0,13,cleaning_test
+"[3.652600049972534, 329.86968994140625, 479.1206970214844, 639.3366088867188]",dining table,60,0.5338613390922546,yolo,,2460,82.0,27,cleaning_test
+"[141.10850524902344, 351.5153503417969, 283.97027587890625, 419.8524169921875]",bowl,45,0.35753071308135986,yolo,,2460,82.0,100,cleaning_test
+"[349.0, 629.0, 406.0, 722.0]",yellow_cloth_candidate,-1,0.502,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2460,82.0,101,cleaning_test
+"[243.0, 480.0, 454.0, 662.0]",yellow_cloth_candidate,-1,0.736,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2460,82.0,73,cleaning_test
+"[1.1204031705856323, 489.6192626953125, 412.5743103027344, 847.2546997070312]",person,0,0.650092363357544,yolo,,2490,83.0,13,cleaning_test
+"[32.08448028564453, 349.1545715332031, 79.64518737792969, 406.1305236816406]",cup,41,0.3688138723373413,yolo,,2490,83.0,102,cleaning_test
+"[3.7526302337646484, 328.9797058105469, 479.64447021484375, 839.6343994140625]",dining table,60,0.3606686592102051,yolo,,2490,83.0,27,cleaning_test
+"[260.0, 501.0, 480.0, 745.0]",yellow_cloth_candidate,-1,0.935,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2490,83.0,73,cleaning_test
+"[0.0, 500.17901611328125, 317.7264709472656, 847.4187622070312]",person,0,0.7579288482666016,yolo,,2520,84.0,13,cleaning_test
+"[333.93792724609375, 537.1965942382812, 478.5066833496094, 847.7240600585938]",person,0,0.6145296692848206,yolo,,2520,84.0,14,cleaning_test
+"[4.330838680267334, 304.33197021484375, 476.83868408203125, 846.2930297851562]",dining table,60,0.5077812671661377,yolo,,2520,84.0,27,cleaning_test
+"[222.0, 472.0, 474.0, 704.0]",yellow_cloth_candidate,-1,0.917,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2520,84.0,73,cleaning_test
+"[283.50146484375, 521.046875, 479.31463623046875, 847.3795166015625]",person,0,0.5280359983444214,yolo,,2550,85.0,14,cleaning_test
+"[0.0, 482.3642883300781, 168.64454650878906, 846.8018188476562]",person,0,0.5118117928504944,yolo,,2550,85.0,66,cleaning_test
+"[175.2668914794922, 349.6881408691406, 320.3843688964844, 423.6871032714844]",bowl,45,0.4552336037158966,yolo,,2550,85.0,100,cleaning_test
+"[182.0, 452.0, 428.0, 684.0]",yellow_cloth_candidate,-1,0.884,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2550,85.0,73,cleaning_test
+"[0.9569233655929565, 521.5902099609375, 231.86643981933594, 847.2306518554688]",person,0,0.7076244950294495,yolo,,2580,86.0,13,cleaning_test
+"[28.665029525756836, 254.3563995361328, 82.29505157470703, 339.2132263183594]",cup,41,0.5916034579277039,yolo,,2580,86.0,103,cleaning_test
+"[273.3844299316406, 542.943115234375, 479.37481689453125, 847.3557739257812]",person,0,0.44856107234954834,yolo,,2580,86.0,14,cleaning_test
+"[188.3278045654297, 365.2726135253906, 332.88934326171875, 439.1705017089844]",bowl,45,0.3694632351398468,yolo,,2580,86.0,100,cleaning_test
+"[5.241267681121826, 340.3655090332031, 479.4317626953125, 847.9102172851562]",dining table,60,0.365437775850296,yolo,,2580,86.0,27,cleaning_test
+"[214.0, 469.0, 428.0, 708.0]",yellow_cloth_candidate,-1,0.885,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2580,86.0,73,cleaning_test
+"[82.06439208984375, 548.510009765625, 479.13299560546875, 847.5145874023438]",person,0,0.8053428530693054,yolo,,2610,87.0,14,cleaning_test
+"[140.9418487548828, 373.2620544433594, 285.5402526855469, 451.50732421875]",bowl,45,0.5056576728820801,yolo,,2610,87.0,100,cleaning_test
+"[280.0, 622.0, 382.0, 756.0]",yellow_cloth_candidate,-1,0.594,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2610,87.0,104,cleaning_test
+"[150.0, 489.0, 436.0, 662.0]",yellow_cloth_candidate,-1,0.79,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2610,87.0,73,cleaning_test
+"[226.28732299804688, 562.6588745117188, 479.9619140625, 847.7366943359375]",person,0,0.7325876355171204,yolo,,2640,88.0,14,cleaning_test
+"[0.9494170546531677, 513.8779296875, 214.7688751220703, 847.5616455078125]",person,0,0.7098128199577332,yolo,,2640,88.0,13,cleaning_test
+"[118.0, 467.0, 364.0, 622.0]",yellow_cloth_candidate,-1,0.746,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2640,88.0,73,cleaning_test
+"[76.56143188476562, 609.15283203125, 478.4810485839844, 847.5088500976562]",person,0,0.7578046917915344,yolo,,2670,89.0,14,cleaning_test
+"[5.177413463592529, 323.4523620605469, 480.0, 845.6386108398438]",dining table,60,0.5067476630210876,yolo,,2670,89.0,27,cleaning_test
+"[124.0, 518.0, 438.0, 734.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2670,89.0,94,cleaning_test
+"[3.175797462463379, 512.8925170898438, 480.0, 847.3145751953125]",person,0,0.36886149644851685,yolo,,2700,90.0,14,cleaning_test
+"[96.0, 479.0, 328.0, 634.0]",yellow_cloth_candidate,-1,0.782,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2700,90.0,73,cleaning_test
+"[0.61539626121521, 536.3971557617188, 477.7232666015625, 847.223388671875]",person,0,0.6359997987747192,yolo,,2730,91.0,14,cleaning_test
+"[94.34273529052734, 403.3851318359375, 262.1026306152344, 504.75531005859375]",bowl,45,0.375212699174881,yolo,,2730,91.0,105,cleaning_test
+"[90.0, 475.0, 336.0, 595.0]",yellow_cloth_candidate,-1,0.657,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2730,91.0,73,cleaning_test
+"[0.0, 509.0245666503906, 214.13462829589844, 846.8862915039062]",person,0,0.7214038372039795,yolo,,2760,92.0,13,cleaning_test
+"[214.95643615722656, 502.3583984375, 479.3967590332031, 847.0736083984375]",person,0,0.693071722984314,yolo,,2760,92.0,14,cleaning_test
+"[94.6055679321289, 353.35076904296875, 249.21002197265625, 438.57696533203125]",bowl,45,0.3714425265789032,yolo,,2760,92.0,100,cleaning_test
+"[86.0, 415.0, 320.0, 560.0]",yellow_cloth_candidate,-1,0.773,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2760,92.0,73,cleaning_test
+"[0.0, 522.0120849609375, 278.0042419433594, 846.9954833984375]",person,0,0.7445918917655945,yolo,,2790,93.0,13,cleaning_test
+"[293.506103515625, 505.85028076171875, 480.0, 831.5411376953125]",person,0,0.4629570543766022,yolo,,2790,93.0,14,cleaning_test
+"[148.0, 408.0, 400.0, 544.0]",yellow_cloth_candidate,-1,0.796,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2790,93.0,73,cleaning_test
+"[0.6331402659416199, 549.70849609375, 222.41921997070312, 847.43212890625]",person,0,0.7674599289894104,yolo,,2820,94.0,13,cleaning_test
+"[242.70704650878906, 531.8447265625, 479.45501708984375, 846.9451904296875]",person,0,0.6025568246841431,yolo,,2820,94.0,14,cleaning_test
+"[136.9112548828125, 356.8064270019531, 288.2954406738281, 441.4849548339844]",bowl,45,0.515691876411438,yolo,,2820,94.0,100,cleaning_test
+"[108.0, 429.0, 326.0, 594.0]",yellow_cloth_candidate,-1,0.81,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2820,94.0,73,cleaning_test
+"[1.3152436017990112, 549.26171875, 477.8698425292969, 847.2293701171875]",person,0,0.47041037678718567,yolo,,2850,95.0,14,cleaning_test
+"[63.06557083129883, 363.69354248046875, 108.11095428466797, 416.5690612792969]",cup,41,0.37321972846984863,yolo,,2850,95.0,106,cleaning_test
+"[275.517333984375, 546.7412719726562, 478.81756591796875, 847.1530151367188]",person,0,0.3663954436779022,yolo,,2850,95.0,14,cleaning_test
+"[150.0, 460.0, 396.0, 587.0]",yellow_cloth_candidate,-1,0.769,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2850,95.0,73,cleaning_test
+"[27.644393920898438, 580.0504760742188, 478.6070251464844, 847.7159423828125]",person,0,0.6950164437294006,yolo,,2880,96.0,14,cleaning_test
+"[48.0, 496.0, 338.0, 739.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2880,96.0,94,cleaning_test
+"[37.463905334472656, 603.6469116210938, 479.67279052734375, 847.6397094726562]",person,0,0.8241094350814819,yolo,,2910,97.0,14,cleaning_test
+"[2.108363389968872, 327.7970275878906, 478.42626953125, 842.0433349609375]",dining table,60,0.42359378933906555,yolo,,2910,97.0,27,cleaning_test
+"[112.1826400756836, 366.3004150390625, 153.63575744628906, 415.9513854980469]",cup,41,0.4008501172065735,yolo,,2910,97.0,107,cleaning_test
+"[32.0, 530.0, 268.0, 741.0]",yellow_cloth_candidate,-1,0.899,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2910,97.0,94,cleaning_test
+"[37.717987060546875, 598.5218505859375, 477.24041748046875, 847.2766723632812]",person,0,0.7538034319877625,yolo,,2940,98.0,14,cleaning_test
+"[73.23290252685547, 383.7514343261719, 117.20301818847656, 435.28570556640625]",cup,41,0.4503133296966553,yolo,,2940,98.0,98,cleaning_test
+"[244.0, 513.0, 474.0, 720.0]",yellow_cloth_candidate,-1,0.827,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2940,98.0,108,cleaning_test
+"[41.8703727722168, 602.4025268554688, 476.58880615234375, 847.2920532226562]",person,0,0.5942118167877197,yolo,,2970,99.0,14,cleaning_test
+"[141.15554809570312, 435.6802062988281, 309.7300720214844, 544.772216796875]",bowl,45,0.4046974182128906,yolo,,2970,99.0,109,cleaning_test
+"[169.0, 677.0, 247.0, 734.0]",yellow_cloth_candidate,-1,0.49,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2970,99.0,110,cleaning_test
+"[29.0, 529.0, 286.0, 740.0]",yellow_cloth_candidate,-1,0.771,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2970,99.0,94,cleaning_test
+"[52.0, 334.0, 110.0, 372.0]",yellow_cloth_candidate,-1,0.475,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,2970,99.0,111,cleaning_test
+"[0.0, 362.86981201171875, 479.23516845703125, 845.27880859375]",dining table,60,0.5022982954978943,yolo,,3000,100.0,27,cleaning_test
+"[159.0, 772.0, 216.0, 833.0]",yellow_cloth_candidate,-1,0.482,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3000,100.0,112,cleaning_test
+"[34.0, 626.0, 310.0, 819.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3000,100.0,94,cleaning_test
+"[25.69696044921875, 591.6519775390625, 477.16497802734375, 847.6389770507812]",person,0,0.5333316326141357,yolo,,3030,101.0,14,cleaning_test
+"[230.0, 675.0, 351.0, 783.0]",yellow_cloth_candidate,-1,0.547,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3030,101.0,113,cleaning_test
+"[196.0, 540.0, 412.0, 681.0]",yellow_cloth_candidate,-1,0.704,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3030,101.0,108,cleaning_test
+"[10.102444648742676, 555.1409301757812, 477.43231201171875, 847.37646484375]",person,0,0.7328112721443176,yolo,,3060,102.0,14,cleaning_test
+"[202.0, 625.0, 282.0, 694.0]",yellow_cloth_candidate,-1,0.503,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3060,102.0,114,cleaning_test
+"[120.0, 512.0, 312.0, 641.0]",yellow_cloth_candidate,-1,0.66,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3060,102.0,115,cleaning_test
+"[79.43135833740234, 595.6426391601562, 478.29132080078125, 847.5118408203125]",person,0,0.7586654424667358,yolo,,3090,103.0,14,cleaning_test
+"[0.9663112759590149, 323.95928955078125, 477.9868469238281, 845.113525390625]",dining table,60,0.4028850495815277,yolo,,3090,103.0,27,cleaning_test
+"[320.0, 711.0, 394.0, 843.0]",yellow_cloth_candidate,-1,0.529,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3090,103.0,116,cleaning_test
+"[310.0, 574.0, 480.0, 690.0]",yellow_cloth_candidate,-1,0.616,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3090,103.0,117,cleaning_test
+"[52.57182693481445, 336.3236389160156, 478.3881530761719, 847.109130859375]",dining table,60,0.6483217477798462,yolo,,3120,104.0,27,cleaning_test
+"[189.82420349121094, 702.029541015625, 386.2188415527344, 847.8217163085938]",person,0,0.6218252182006836,yolo,,3120,104.0,118,cleaning_test
+"[263.6884765625, 386.9771423339844, 303.40863037109375, 437.59735107421875]",cup,41,0.39258378744125366,yolo,,3120,104.0,119,cleaning_test
+"[24.0, 632.0, 304.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3120,104.0,94,cleaning_test
+"[82.5438232421875, 338.7314453125, 480.0, 845.9979248046875]",dining table,60,0.5844189524650574,yolo,,3150,105.0,27,cleaning_test
+"[179.6923065185547, 630.8402099609375, 478.1258850097656, 847.5773315429688]",person,0,0.5694574117660522,yolo,,3150,105.0,14,cleaning_test
+"[232.97254943847656, 388.9307556152344, 270.2185974121094, 437.37042236328125]",cup,41,0.47935110330581665,yolo,,3150,105.0,120,cleaning_test
+"[198.0, 584.0, 440.0, 791.0]",yellow_cloth_candidate,-1,0.907,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3150,105.0,121,cleaning_test
+"[173.7906036376953, 663.9743041992188, 460.8601989746094, 847.6427001953125]",person,0,0.7209958434104919,yolo,,3180,106.0,14,cleaning_test
+"[1.3766698837280273, 289.1876220703125, 478.2217102050781, 845.0181884765625]",dining table,60,0.5606244802474976,yolo,,3180,106.0,27,cleaning_test
+"[282.723876953125, 174.30381774902344, 313.8859558105469, 218.9141082763672]",bottle,39,0.3649015426635742,yolo,,3180,106.0,122,cleaning_test
+"[170.0, 598.0, 412.0, 848.0]",yellow_cloth_candidate,-1,0.95,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3180,106.0,121,cleaning_test
+"[28.65104866027832, 593.6947021484375, 395.0691833496094, 847.7349853515625]",person,0,0.6045105457305908,yolo,,3210,107.0,13,cleaning_test
+"[57.13143539428711, 352.03961181640625, 102.78677368164062, 409.16510009765625]",cup,41,0.38561907410621643,yolo,,3210,107.0,106,cleaning_test
+"[86.0, 508.0, 282.0, 690.0]",yellow_cloth_candidate,-1,0.769,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3210,107.0,115,cleaning_test
+"[122.47477722167969, 615.4100341796875, 475.5570068359375, 847.60009765625]",person,0,0.8422096967697144,yolo,,3240,108.0,14,cleaning_test
+"[0.9464428424835205, 363.3121032714844, 406.3670349121094, 845.1348876953125]",dining table,60,0.37884682416915894,yolo,,3240,108.0,27,cleaning_test
+"[206.0, 550.0, 388.0, 774.0]",yellow_cloth_candidate,-1,0.792,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3240,108.0,108,cleaning_test
+"[180.4611053466797, 650.2855224609375, 393.67987060546875, 847.6787109375]",person,0,0.4339950680732727,yolo,,3270,109.0,118,cleaning_test
+"[72.0, 599.0, 232.0, 848.0]",yellow_cloth_candidate,-1,0.723,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3270,109.0,94,cleaning_test
+"[15.489043235778809, 572.5038452148438, 269.96038818359375, 847.702880859375]",person,0,0.781216561794281,yolo,,3300,110.0,13,cleaning_test
+"[47.745731353759766, 88.45895385742188, 77.88877868652344, 164.8017578125]",bottle,39,0.4987146556377411,yolo,,3300,110.0,123,cleaning_test
+"[212.0, 532.0, 320.0, 702.0]",yellow_cloth_candidate,-1,0.582,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3300,110.0,108,cleaning_test
+"[367.56195068359375, 349.0718994140625, 463.89849853515625, 520.5204467773438]",bottle,39,0.5275492668151855,yolo,,3330,111.0,124,cleaning_test
+"[294.3689270019531, 470.9609069824219, 480.0, 845.7443237304688]",person,0,0.4287926256656647,yolo,,3330,111.0,14,cleaning_test
+"[216.0, 423.0, 372.0, 600.0]",yellow_cloth_candidate,-1,0.659,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3330,111.0,73,cleaning_test
+"[208.0, 469.0, 360.0, 664.0]",yellow_cloth_candidate,-1,0.651,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3360,112.0,73,cleaning_test
+"[154.0, 510.0, 394.0, 720.0]",yellow_cloth_candidate,-1,0.824,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3390,113.0,73,cleaning_test
+"[0.0, 520.6519775390625, 207.71900939941406, 836.1109008789062]",person,0,0.7209850549697876,yolo,,3420,114.0,13,cleaning_test
+"[230.78555297851562, 545.2677612304688, 479.41650390625, 847.7057495117188]",person,0,0.615940511226654,yolo,,3420,114.0,14,cleaning_test
+"[108.0, 498.0, 360.0, 681.0]",yellow_cloth_candidate,-1,0.828,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3420,114.0,115,cleaning_test
+"[185.03575134277344, 550.7240600585938, 479.5392761230469, 847.3286743164062]",person,0,0.47898468375205994,yolo,,3450,115.0,14,cleaning_test
+"[0.0, 546.9613647460938, 158.36672973632812, 846.4173583984375]",person,0,0.4419286251068115,yolo,,3450,115.0,13,cleaning_test
+"[80.0, 512.0, 277.0, 727.0]",yellow_cloth_candidate,-1,0.765,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3450,115.0,115,cleaning_test
+"[4.4462056159973145, 562.1431884765625, 360.7337646484375, 847.5911254882812]",person,0,0.8380597829818726,yolo,,3480,116.0,13,cleaning_test
+"[254.0, 517.0, 390.0, 725.0]",yellow_cloth_candidate,-1,0.675,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3480,116.0,73,cleaning_test
+"[0.6625382900238037, 534.0404052734375, 342.56610107421875, 847.3983154296875]",person,0,0.7002570629119873,yolo,,3510,117.0,13,cleaning_test
+"[260.0, 506.0, 480.0, 681.0]",yellow_cloth_candidate,-1,0.798,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3510,117.0,73,cleaning_test
+"[208.54359436035156, 544.17919921875, 479.27374267578125, 847.0361328125]",person,0,0.7331704497337341,yolo,,3540,118.0,14,cleaning_test
+"[0.6762965321540833, 537.8010864257812, 187.60333251953125, 846.9242553710938]",person,0,0.4242144227027893,yolo,,3540,118.0,13,cleaning_test
+"[25.432296752929688, 313.6435241699219, 82.27169799804688, 454.80462646484375]",bottle,39,0.4177844822406769,yolo,,3540,118.0,125,cleaning_test
+"[144.0, 514.0, 339.0, 683.0]",yellow_cloth_candidate,-1,0.709,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3540,118.0,108,cleaning_test
+"[0.7329074740409851, 542.477294921875, 204.3217010498047, 847.244140625]",person,0,0.5471811294555664,yolo,,3570,119.0,13,cleaning_test
+"[3.6851747035980225, 543.380615234375, 478.1263122558594, 847.3975830078125]",person,0,0.48344120383262634,yolo,,3570,119.0,14,cleaning_test
+"[132.0, 521.0, 307.0, 692.0]",yellow_cloth_candidate,-1,0.624,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3570,119.0,108,cleaning_test
+"[20.647661209106445, 540.325439453125, 292.5958251953125, 847.4535522460938]",person,0,0.692787230014801,yolo,,3600,120.0,13,cleaning_test
+"[283.3704528808594, 569.4035034179688, 479.0146789550781, 847.2760009765625]",person,0,0.5660052299499512,yolo,,3600,120.0,14,cleaning_test
+"[206.0, 528.0, 376.0, 598.0]",yellow_cloth_candidate,-1,0.55,hsv_color_heuristic,contiguous high-saturation yellow region; semantic cloth identity is inferred,3600,120.0,126,cleaning_test

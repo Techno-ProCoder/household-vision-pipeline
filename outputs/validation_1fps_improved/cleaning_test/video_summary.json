@@ -1,0 +1,1525 @@
+{
+  "video_id": "cleaning_test",
+  "metadata": {
+    "fps": 30.0,
+    "frame_count": 3625,
+    "width": 480,
+    "height": 848,
+    "duration_seconds": 120.83333333333333
+  },
+  "mode": "lightweight",
+  "detector": "yolo",
+  "sampling_fps": 1.0,
+  "frames_processed": 121,
+  "frames_with_objects": 121,
+  "objects_detected": {
+    "yellow_cloth_candidate": 193,
+    "person": 127,
+    "cup": 40,
+    "bottle": 14,
+    "chair": 28,
+    "dining table": 38,
+    "bowl": 21
+  },
+  "unique_tracked_objects": 22,
+  "hand_detection": {
+    "frames_with_hands": 85,
+    "detections": 142,
+    "availability_error": null
+  },
+  "interaction_events": 189,
+  "interaction_counts_by_object_class": {
+    "yellow_cloth_candidate": 187,
+    "chair": 2
+  },
+  "activity_segments": 69,
+  "activity_counts": {
+    "UNKNOWN": 32,
+    "UNCLASSIFIED": 37
+  },
+  "activity_durations_seconds": {
+    "UNKNOWN": 5.0,
+    "UNCLASSIFIED": 39.0
+  },
+  "segments": [
+    {
+      "start_frame": 0,
+      "end_frame": 0,
+      "start_timestamp": 0.0,
+      "end_timestamp": 0.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        0
+      ]
+    },
+    {
+      "start_frame": 30,
+      "end_frame": 60,
+      "start_timestamp": 1.0,
+      "end_timestamp": 2.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.626,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "cup",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        30,
+        60
+      ]
+    },
+    {
+      "start_frame": 120,
+      "end_frame": 180,
+      "start_timestamp": 4.0,
+      "end_timestamp": 6.0,
+      "duration_seconds": 2.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        120,
+        150,
+        180
+      ]
+    },
+    {
+      "start_frame": 210,
+      "end_frame": 210,
+      "start_timestamp": 7.0,
+      "end_timestamp": 7.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        210
+      ]
+    },
+    {
+      "start_frame": 240,
+      "end_frame": 270,
+      "start_timestamp": 8.0,
+      "end_timestamp": 9.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        240,
+        270
+      ]
+    },
+    {
+      "start_frame": 300,
+      "end_frame": 330,
+      "start_timestamp": 10.0,
+      "end_timestamp": 11.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "cup",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        300,
+        330
+      ]
+    },
+    {
+      "start_frame": 390,
+      "end_frame": 420,
+      "start_timestamp": 13.0,
+      "end_timestamp": 14.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "MOVING_OBJECT",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        390,
+        420
+      ]
+    },
+    {
+      "start_frame": 480,
+      "end_frame": 480,
+      "start_timestamp": 16.0,
+      "end_timestamp": 16.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        480
+      ]
+    },
+    {
+      "start_frame": 510,
+      "end_frame": 600,
+      "start_timestamp": 17.0,
+      "end_timestamp": 20.0,
+      "duration_seconds": 3.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bottle",
+        "chair",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "NEAR",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        510,
+        540,
+        570,
+        600
+      ]
+    },
+    {
+      "start_frame": 630,
+      "end_frame": 630,
+      "start_timestamp": 21.0,
+      "end_timestamp": 21.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "bottle",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        630
+      ]
+    },
+    {
+      "start_frame": 660,
+      "end_frame": 690,
+      "start_timestamp": 22.0,
+      "end_timestamp": 23.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bottle",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        660,
+        690
+      ]
+    },
+    {
+      "start_frame": 750,
+      "end_frame": 840,
+      "start_timestamp": 25.0,
+      "end_timestamp": 28.0,
+      "duration_seconds": 3.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "chair",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        750,
+        780,
+        810,
+        840
+      ]
+    },
+    {
+      "start_frame": 900,
+      "end_frame": 900,
+      "start_timestamp": 30.0,
+      "end_timestamp": 30.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.585,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "chair",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "MOVING_OBJECT",
+        "NEAR",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        900
+      ]
+    },
+    {
+      "start_frame": 930,
+      "end_frame": 930,
+      "start_timestamp": 31.0,
+      "end_timestamp": 31.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "chair",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        930
+      ]
+    },
+    {
+      "start_frame": 960,
+      "end_frame": 960,
+      "start_timestamp": 32.0,
+      "end_timestamp": 32.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "chair",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        960
+      ]
+    },
+    {
+      "start_frame": 990,
+      "end_frame": 990,
+      "start_timestamp": 33.0,
+      "end_timestamp": 33.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "bottle",
+        "bowl",
+        "chair",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        990
+      ]
+    },
+    {
+      "start_frame": 1020,
+      "end_frame": 1020,
+      "start_timestamp": 34.0,
+      "end_timestamp": 34.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "chair",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1020
+      ]
+    },
+    {
+      "start_frame": 1050,
+      "end_frame": 1050,
+      "start_timestamp": 35.0,
+      "end_timestamp": 35.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "chair",
+        "cup",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1050
+      ]
+    },
+    {
+      "start_frame": 1080,
+      "end_frame": 1080,
+      "start_timestamp": 36.0,
+      "end_timestamp": 36.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "chair",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1080
+      ]
+    },
+    {
+      "start_frame": 1110,
+      "end_frame": 1110,
+      "start_timestamp": 37.0,
+      "end_timestamp": 37.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "chair",
+        "cup",
+        "dining table",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1110
+      ]
+    },
+    {
+      "start_frame": 1140,
+      "end_frame": 1140,
+      "start_timestamp": 38.0,
+      "end_timestamp": 38.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "dining table",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1140
+      ]
+    },
+    {
+      "start_frame": 1170,
+      "end_frame": 1170,
+      "start_timestamp": 39.0,
+      "end_timestamp": 39.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "bottle",
+        "cup",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1170
+      ]
+    },
+    {
+      "start_frame": 1200,
+      "end_frame": 1200,
+      "start_timestamp": 40.0,
+      "end_timestamp": 40.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1200
+      ]
+    },
+    {
+      "start_frame": 1230,
+      "end_frame": 1230,
+      "start_timestamp": 41.0,
+      "end_timestamp": 41.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "cup",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1230
+      ]
+    },
+    {
+      "start_frame": 1260,
+      "end_frame": 1260,
+      "start_timestamp": 42.0,
+      "end_timestamp": 42.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1260
+      ]
+    },
+    {
+      "start_frame": 1290,
+      "end_frame": 1290,
+      "start_timestamp": 43.0,
+      "end_timestamp": 43.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1290
+      ]
+    },
+    {
+      "start_frame": 1320,
+      "end_frame": 1320,
+      "start_timestamp": 44.0,
+      "end_timestamp": 44.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.598,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1320
+      ]
+    },
+    {
+      "start_frame": 1350,
+      "end_frame": 1350,
+      "start_timestamp": 45.0,
+      "end_timestamp": 45.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "bottle",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1350
+      ]
+    },
+    {
+      "start_frame": 1380,
+      "end_frame": 1440,
+      "start_timestamp": 46.0,
+      "end_timestamp": 48.0,
+      "duration_seconds": 2.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1380,
+        1410,
+        1440
+      ]
+    },
+    {
+      "start_frame": 1470,
+      "end_frame": 1470,
+      "start_timestamp": 49.0,
+      "end_timestamp": 49.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "bowl",
+        "cup",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1470
+      ]
+    },
+    {
+      "start_frame": 1500,
+      "end_frame": 1500,
+      "start_timestamp": 50.0,
+      "end_timestamp": 50.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "dining table",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1500
+      ]
+    },
+    {
+      "start_frame": 1530,
+      "end_frame": 1530,
+      "start_timestamp": 51.0,
+      "end_timestamp": 51.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1530
+      ]
+    },
+    {
+      "start_frame": 1560,
+      "end_frame": 1560,
+      "start_timestamp": 52.0,
+      "end_timestamp": 52.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "NEAR",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1560
+      ]
+    },
+    {
+      "start_frame": 1590,
+      "end_frame": 1620,
+      "start_timestamp": 53.0,
+      "end_timestamp": 54.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1590,
+        1620
+      ]
+    },
+    {
+      "start_frame": 1650,
+      "end_frame": 1680,
+      "start_timestamp": 55.0,
+      "end_timestamp": 56.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "chair",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1650,
+        1680
+      ]
+    },
+    {
+      "start_frame": 1710,
+      "end_frame": 1710,
+      "start_timestamp": 57.0,
+      "end_timestamp": 57.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1710
+      ]
+    },
+    {
+      "start_frame": 1740,
+      "end_frame": 1770,
+      "start_timestamp": 58.0,
+      "end_timestamp": 59.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1740,
+        1770
+      ]
+    },
+    {
+      "start_frame": 1800,
+      "end_frame": 1800,
+      "start_timestamp": 60.0,
+      "end_timestamp": 60.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1800
+      ]
+    },
+    {
+      "start_frame": 1830,
+      "end_frame": 1830,
+      "start_timestamp": 61.0,
+      "end_timestamp": 61.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.588,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "NEAR",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1830
+      ]
+    },
+    {
+      "start_frame": 1860,
+      "end_frame": 1860,
+      "start_timestamp": 62.0,
+      "end_timestamp": 62.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        1860
+      ]
+    },
+    {
+      "start_frame": 1890,
+      "end_frame": 1920,
+      "start_timestamp": 63.0,
+      "end_timestamp": 64.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1890,
+        1920
+      ]
+    },
+    {
+      "start_frame": 1980,
+      "end_frame": 2010,
+      "start_timestamp": 66.0,
+      "end_timestamp": 67.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        1980,
+        2010
+      ]
+    },
+    {
+      "start_frame": 2040,
+      "end_frame": 2070,
+      "start_timestamp": 68.0,
+      "end_timestamp": 69.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        2040,
+        2070
+      ]
+    },
+    {
+      "start_frame": 2100,
+      "end_frame": 2220,
+      "start_timestamp": 70.0,
+      "end_timestamp": 74.0,
+      "duration_seconds": 4.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "cup",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        2100,
+        2130,
+        2160,
+        2190,
+        2220
+      ]
+    },
+    {
+      "start_frame": 2250,
+      "end_frame": 2250,
+      "start_timestamp": 75.0,
+      "end_timestamp": 75.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "bowl",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        2250
+      ]
+    },
+    {
+      "start_frame": 2280,
+      "end_frame": 2340,
+      "start_timestamp": 76.0,
+      "end_timestamp": 78.0,
+      "duration_seconds": 2.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "NEAR",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        2280,
+        2310,
+        2340
+      ]
+    },
+    {
+      "start_frame": 2370,
+      "end_frame": 2370,
+      "start_timestamp": 79.0,
+      "end_timestamp": 79.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "cup",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        2370
+      ]
+    },
+    {
+      "start_frame": 2400,
+      "end_frame": 2520,
+      "start_timestamp": 80.0,
+      "end_timestamp": 84.0,
+      "duration_seconds": 4.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "NEAR",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        2400,
+        2430,
+        2460,
+        2490,
+        2520
+      ]
+    },
+    {
+      "start_frame": 2550,
+      "end_frame": 2550,
+      "start_timestamp": 85.0,
+      "end_timestamp": 85.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "bowl",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "NEAR"
+      ],
+      "supporting_frame_ids": [
+        2550
+      ]
+    },
+    {
+      "start_frame": 2580,
+      "end_frame": 2610,
+      "start_timestamp": 86.0,
+      "end_timestamp": 87.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        2580,
+        2610
+      ]
+    },
+    {
+      "start_frame": 2670,
+      "end_frame": 2670,
+      "start_timestamp": 89.0,
+      "end_timestamp": 89.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        2670
+      ]
+    },
+    {
+      "start_frame": 2700,
+      "end_frame": 2730,
+      "start_timestamp": 90.0,
+      "end_timestamp": 91.0,
+      "duration_seconds": 1.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        2700,
+        2730
+      ]
+    },
+    {
+      "start_frame": 2790,
+      "end_frame": 2790,
+      "start_timestamp": 93.0,
+      "end_timestamp": 93.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "MOVING_OBJECT",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        2790
+      ]
+    },
+    {
+      "start_frame": 2820,
+      "end_frame": 2820,
+      "start_timestamp": 94.0,
+      "end_timestamp": 94.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "bowl",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        2820
+      ]
+    },
+    {
+      "start_frame": 2850,
+      "end_frame": 2850,
+      "start_timestamp": 95.0,
+      "end_timestamp": 95.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "cup",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        2850
+      ]
+    },
+    {
+      "start_frame": 2880,
+      "end_frame": 2880,
+      "start_timestamp": 96.0,
+      "end_timestamp": 96.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        2880
+      ]
+    },
+    {
+      "start_frame": 2910,
+      "end_frame": 2910,
+      "start_timestamp": 97.0,
+      "end_timestamp": 97.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        2910
+      ]
+    },
+    {
+      "start_frame": 2940,
+      "end_frame": 2940,
+      "start_timestamp": 98.0,
+      "end_timestamp": 98.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "cup",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        2940
+      ]
+    },
+    {
+      "start_frame": 2970,
+      "end_frame": 2970,
+      "start_timestamp": 99.0,
+      "end_timestamp": 99.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bowl",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "NEAR",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        2970
+      ]
+    },
+    {
+      "start_frame": 3000,
+      "end_frame": 3000,
+      "start_timestamp": 100.0,
+      "end_timestamp": 100.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "dining table",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        3000
+      ]
+    },
+    {
+      "start_frame": 3030,
+      "end_frame": 3150,
+      "start_timestamp": 101.0,
+      "end_timestamp": 105.0,
+      "duration_seconds": 4.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "NEAR",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        3030,
+        3060,
+        3090,
+        3120,
+        3150
+      ]
+    },
+    {
+      "start_frame": 3180,
+      "end_frame": 3180,
+      "start_timestamp": 106.0,
+      "end_timestamp": 106.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "bottle",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        3180
+      ]
+    },
+    {
+      "start_frame": 3210,
+      "end_frame": 3210,
+      "start_timestamp": 107.0,
+      "end_timestamp": 107.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "cup",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        3210
+      ]
+    },
+    {
+      "start_frame": 3240,
+      "end_frame": 3240,
+      "start_timestamp": 108.0,
+      "end_timestamp": 108.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        3240
+      ]
+    },
+    {
+      "start_frame": 3270,
+      "end_frame": 3330,
+      "start_timestamp": 109.0,
+      "end_timestamp": 111.0,
+      "duration_seconds": 2.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bottle",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        3270,
+        3300,
+        3330
+      ]
+    },
+    {
+      "start_frame": 3360,
+      "end_frame": 3360,
+      "start_timestamp": 112.0,
+      "end_timestamp": 112.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        3360
+      ]
+    },
+    {
+      "start_frame": 3390,
+      "end_frame": 3450,
+      "start_timestamp": 113.0,
+      "end_timestamp": 115.0,
+      "duration_seconds": 2.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        3390,
+        3420,
+        3450
+      ]
+    },
+    {
+      "start_frame": 3480,
+      "end_frame": 3480,
+      "start_timestamp": 116.0,
+      "end_timestamp": 116.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        3480
+      ]
+    },
+    {
+      "start_frame": 3510,
+      "end_frame": 3600,
+      "start_timestamp": 117.0,
+      "end_timestamp": 120.0,
+      "duration_seconds": 3.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bottle",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        3510,
+        3540,
+        3570,
+        3600
+      ]
+    }
+  ],
+  "stage_status": {
+    "yolo": {
+      "available": true,
+      "calls": 121,
+      "inference_failures": 0
+    },
+    "yellow_cloth_heuristic": {
+      "available": true,
+      "provenance": "HSV color segmentation; outputs are candidates, not trained-model detections"
+    },
+    "mediapipe_hands": {
+      "available": true
+    },
+    "clip": {
+      "requested": false,
+      "available": false
+    }
+  },
+  "model_failures": [],
+  "elapsed_seconds": 28.91,
+  "outputs": {
+    "parquet_written": true,
+    "annotated_video": false
+  },
+  "limitations": [
+    "COCO weights are restricted to supported household classes. YOLO-World initialization requires its CLIP text weights; use trained custom weights for reliable cloth identity.",
+    "Yellow-cloth candidates are HSV color evidence, not a trained object-model detection or verified cloth identity.",
+    "Interaction contact is geometric inference, not direct physical-contact proof."
+  ]
+}

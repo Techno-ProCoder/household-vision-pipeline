@@ -1,0 +1,26 @@
+[
+  {
+    "video_id": "cleaning_test",
+    "metadata": {
+      "fps": 30.0,
+      "frame_count": 3625,
+      "width": 480,
+      "height": 848,
+      "duration_seconds": 120.83333333333333
+    },
+    "mode": "lightweight",
+    "frames_processed": 605,
+    "segments": 1,
+    "model_failures": [
+      "MediaPipe unavailable: module 'mediapipe' has no attribute 'solutions'"
+    ],
+    "outputs": {
+      "parquet_written": true,
+      "annotated_video": true
+    },
+    "limitations": [
+      "COCO weights cannot detect custom cleaning classes; configure --weights with trained custom YOLO weights for them.",
+      "Interaction contact is geometric inference, not direct physical-contact proof."
+    ]
+  }
+]

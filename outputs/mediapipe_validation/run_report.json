@@ -1,0 +1,3250 @@
+[
+  {
+    "video_id": "cleaning_test",
+    "metadata": {
+      "fps": 30.0,
+      "frame_count": 3625,
+      "width": 480,
+      "height": 848,
+      "duration_seconds": 120.83333333333333
+    },
+    "mode": "lightweight",
+    "detector": "yolo",
+    "frames_processed": 605,
+    "frames_with_objects": 540,
+    "objects_detected": {
+      "cup": 160,
+      "person": 597,
+      "bowl": 124,
+      "bottle": 47,
+      "chair": 142,
+      "dining table": 182,
+      "sink": 8
+    },
+    "unique_tracked_objects": 3,
+    "hand_detection": {
+      "frames_with_hands": 503,
+      "detections": 872,
+      "availability_error": null
+    },
+    "interaction_events": 1115,
+    "activity_segments": 145,
+    "segments": [
+      {
+        "start_frame": 0,
+        "end_frame": 54,
+        "start_timestamp": 0.0,
+        "end_timestamp": 1.8,
+        "duration_seconds": 1.8,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          0,
+          6,
+          12,
+          18,
+          24,
+          30,
+          36,
+          42,
+          48,
+          54
+        ]
+      },
+      {
+        "start_frame": 60,
+        "end_frame": 66,
+        "start_timestamp": 2.0,
+        "end_timestamp": 2.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          60,
+          66
+        ]
+      },
+      {
+        "start_frame": 102,
+        "end_frame": 120,
+        "start_timestamp": 3.4,
+        "end_timestamp": 4.0,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          102,
+          108,
+          114,
+          120
+        ]
+      },
+      {
+        "start_frame": 132,
+        "end_frame": 204,
+        "start_timestamp": 4.4,
+        "end_timestamp": 6.8,
+        "duration_seconds": 2.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          132,
+          138,
+          144,
+          150,
+          156,
+          162,
+          168,
+          174,
+          180,
+          186,
+          192,
+          198,
+          204
+        ]
+      },
+      {
+        "start_frame": 216,
+        "end_frame": 354,
+        "start_timestamp": 7.2,
+        "end_timestamp": 11.8,
+        "duration_seconds": 4.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          216,
+          222,
+          228,
+          234,
+          240,
+          246,
+          252,
+          258,
+          264,
+          270,
+          276,
+          282,
+          288,
+          294,
+          300,
+          306,
+          312,
+          318,
+          324,
+          330,
+          336,
+          342,
+          348,
+          354
+        ]
+      },
+      {
+        "start_frame": 372,
+        "end_frame": 378,
+        "start_timestamp": 12.4,
+        "end_timestamp": 12.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          372,
+          378
+        ]
+      },
+      {
+        "start_frame": 390,
+        "end_frame": 408,
+        "start_timestamp": 13.0,
+        "end_timestamp": 13.6,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          390,
+          396,
+          402,
+          408
+        ]
+      },
+      {
+        "start_frame": 420,
+        "end_frame": 426,
+        "start_timestamp": 14.0,
+        "end_timestamp": 14.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          420,
+          426
+        ]
+      },
+      {
+        "start_frame": 456,
+        "end_frame": 462,
+        "start_timestamp": 15.2,
+        "end_timestamp": 15.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          456,
+          462
+        ]
+      },
+      {
+        "start_frame": 486,
+        "end_frame": 492,
+        "start_timestamp": 16.2,
+        "end_timestamp": 16.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          486,
+          492
+        ]
+      },
+      {
+        "start_frame": 498,
+        "end_frame": 504,
+        "start_timestamp": 16.6,
+        "end_timestamp": 16.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          498,
+          504
+        ]
+      },
+      {
+        "start_frame": 516,
+        "end_frame": 522,
+        "start_timestamp": 17.2,
+        "end_timestamp": 17.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          516,
+          522
+        ]
+      },
+      {
+        "start_frame": 540,
+        "end_frame": 546,
+        "start_timestamp": 18.0,
+        "end_timestamp": 18.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "chair",
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          540,
+          546
+        ]
+      },
+      {
+        "start_frame": 552,
+        "end_frame": 564,
+        "start_timestamp": 18.4,
+        "end_timestamp": 18.8,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "cup"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          552,
+          558,
+          564
+        ]
+      },
+      {
+        "start_frame": 576,
+        "end_frame": 582,
+        "start_timestamp": 19.2,
+        "end_timestamp": 19.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          576,
+          582
+        ]
+      },
+      {
+        "start_frame": 594,
+        "end_frame": 600,
+        "start_timestamp": 19.8,
+        "end_timestamp": 20.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "bowl",
+          "cup",
+          "dining table",
+          "person",
+          "sink"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          594,
+          600
+        ]
+      },
+      {
+        "start_frame": 612,
+        "end_frame": 618,
+        "start_timestamp": 20.4,
+        "end_timestamp": 20.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "cup",
+          "dining table"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          612,
+          618
+        ]
+      },
+      {
+        "start_frame": 624,
+        "end_frame": 630,
+        "start_timestamp": 20.8,
+        "end_timestamp": 21.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          624,
+          630
+        ]
+      },
+      {
+        "start_frame": 648,
+        "end_frame": 654,
+        "start_timestamp": 21.6,
+        "end_timestamp": 21.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "cup",
+          "dining table"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          648,
+          654
+        ]
+      },
+      {
+        "start_frame": 672,
+        "end_frame": 684,
+        "start_timestamp": 22.4,
+        "end_timestamp": 22.8,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          672,
+          678,
+          684
+        ]
+      },
+      {
+        "start_frame": 690,
+        "end_frame": 702,
+        "start_timestamp": 23.0,
+        "end_timestamp": 23.4,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          690,
+          696,
+          702
+        ]
+      },
+      {
+        "start_frame": 726,
+        "end_frame": 732,
+        "start_timestamp": 24.2,
+        "end_timestamp": 24.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          726,
+          732
+        ]
+      },
+      {
+        "start_frame": 762,
+        "end_frame": 768,
+        "start_timestamp": 25.4,
+        "end_timestamp": 25.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          762,
+          768
+        ]
+      },
+      {
+        "start_frame": 774,
+        "end_frame": 780,
+        "start_timestamp": 25.8,
+        "end_timestamp": 26.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          774,
+          780
+        ]
+      },
+      {
+        "start_frame": 786,
+        "end_frame": 792,
+        "start_timestamp": 26.2,
+        "end_timestamp": 26.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          786,
+          792
+        ]
+      },
+      {
+        "start_frame": 798,
+        "end_frame": 804,
+        "start_timestamp": 26.6,
+        "end_timestamp": 26.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          798,
+          804
+        ]
+      },
+      {
+        "start_frame": 816,
+        "end_frame": 822,
+        "start_timestamp": 27.2,
+        "end_timestamp": 27.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          816,
+          822
+        ]
+      },
+      {
+        "start_frame": 834,
+        "end_frame": 840,
+        "start_timestamp": 27.8,
+        "end_timestamp": 28.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          834,
+          840
+        ]
+      },
+      {
+        "start_frame": 852,
+        "end_frame": 858,
+        "start_timestamp": 28.4,
+        "end_timestamp": 28.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          852,
+          858
+        ]
+      },
+      {
+        "start_frame": 870,
+        "end_frame": 876,
+        "start_timestamp": 29.0,
+        "end_timestamp": 29.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          870,
+          876
+        ]
+      },
+      {
+        "start_frame": 888,
+        "end_frame": 894,
+        "start_timestamp": 29.6,
+        "end_timestamp": 29.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          888,
+          894
+        ]
+      },
+      {
+        "start_frame": 912,
+        "end_frame": 936,
+        "start_timestamp": 30.4,
+        "end_timestamp": 31.2,
+        "duration_seconds": 0.8,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          912,
+          918,
+          924,
+          930,
+          936
+        ]
+      },
+      {
+        "start_frame": 960,
+        "end_frame": 966,
+        "start_timestamp": 32.0,
+        "end_timestamp": 32.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          960,
+          966
+        ]
+      },
+      {
+        "start_frame": 978,
+        "end_frame": 990,
+        "start_timestamp": 32.6,
+        "end_timestamp": 33.0,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "bowl",
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          978,
+          984,
+          990
+        ]
+      },
+      {
+        "start_frame": 1020,
+        "end_frame": 1026,
+        "start_timestamp": 34.0,
+        "end_timestamp": 34.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1020,
+          1026
+        ]
+      },
+      {
+        "start_frame": 1032,
+        "end_frame": 1044,
+        "start_timestamp": 34.4,
+        "end_timestamp": 34.8,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1032,
+          1038,
+          1044
+        ]
+      },
+      {
+        "start_frame": 1068,
+        "end_frame": 1074,
+        "start_timestamp": 35.6,
+        "end_timestamp": 35.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1068,
+          1074
+        ]
+      },
+      {
+        "start_frame": 1104,
+        "end_frame": 1110,
+        "start_timestamp": 36.8,
+        "end_timestamp": 37.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "cup",
+          "dining table"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1104,
+          1110
+        ]
+      },
+      {
+        "start_frame": 1116,
+        "end_frame": 1122,
+        "start_timestamp": 37.2,
+        "end_timestamp": 37.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1116,
+          1122
+        ]
+      },
+      {
+        "start_frame": 1140,
+        "end_frame": 1158,
+        "start_timestamp": 38.0,
+        "end_timestamp": 38.6,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1140,
+          1146,
+          1152,
+          1158
+        ]
+      },
+      {
+        "start_frame": 1164,
+        "end_frame": 1182,
+        "start_timestamp": 38.8,
+        "end_timestamp": 39.4,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "chair",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1164,
+          1170,
+          1176,
+          1182
+        ]
+      },
+      {
+        "start_frame": 1188,
+        "end_frame": 1194,
+        "start_timestamp": 39.6,
+        "end_timestamp": 39.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1188,
+          1194
+        ]
+      },
+      {
+        "start_frame": 1200,
+        "end_frame": 1206,
+        "start_timestamp": 40.0,
+        "end_timestamp": 40.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1200,
+          1206
+        ]
+      },
+      {
+        "start_frame": 1218,
+        "end_frame": 1236,
+        "start_timestamp": 40.6,
+        "end_timestamp": 41.2,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1218,
+          1224,
+          1230,
+          1236
+        ]
+      },
+      {
+        "start_frame": 1242,
+        "end_frame": 1248,
+        "start_timestamp": 41.4,
+        "end_timestamp": 41.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1242,
+          1248
+        ]
+      },
+      {
+        "start_frame": 1254,
+        "end_frame": 1260,
+        "start_timestamp": 41.8,
+        "end_timestamp": 42.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1254,
+          1260
+        ]
+      },
+      {
+        "start_frame": 1272,
+        "end_frame": 1278,
+        "start_timestamp": 42.4,
+        "end_timestamp": 42.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1272,
+          1278
+        ]
+      },
+      {
+        "start_frame": 1284,
+        "end_frame": 1296,
+        "start_timestamp": 42.8,
+        "end_timestamp": 43.2,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1284,
+          1290,
+          1296
+        ]
+      },
+      {
+        "start_frame": 1302,
+        "end_frame": 1308,
+        "start_timestamp": 43.4,
+        "end_timestamp": 43.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1302,
+          1308
+        ]
+      },
+      {
+        "start_frame": 1320,
+        "end_frame": 1326,
+        "start_timestamp": 44.0,
+        "end_timestamp": 44.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1320,
+          1326
+        ]
+      },
+      {
+        "start_frame": 1332,
+        "end_frame": 1344,
+        "start_timestamp": 44.4,
+        "end_timestamp": 44.8,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1332,
+          1338,
+          1344
+        ]
+      },
+      {
+        "start_frame": 1356,
+        "end_frame": 1362,
+        "start_timestamp": 45.2,
+        "end_timestamp": 45.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1356,
+          1362
+        ]
+      },
+      {
+        "start_frame": 1368,
+        "end_frame": 1380,
+        "start_timestamp": 45.6,
+        "end_timestamp": 46.0,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1368,
+          1374,
+          1380
+        ]
+      },
+      {
+        "start_frame": 1398,
+        "end_frame": 1404,
+        "start_timestamp": 46.6,
+        "end_timestamp": 46.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1398,
+          1404
+        ]
+      },
+      {
+        "start_frame": 1422,
+        "end_frame": 1428,
+        "start_timestamp": 47.4,
+        "end_timestamp": 47.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1422,
+          1428
+        ]
+      },
+      {
+        "start_frame": 1434,
+        "end_frame": 1458,
+        "start_timestamp": 47.8,
+        "end_timestamp": 48.6,
+        "duration_seconds": 0.8,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          1434,
+          1440,
+          1446,
+          1452,
+          1458
+        ]
+      },
+      {
+        "start_frame": 1476,
+        "end_frame": 1482,
+        "start_timestamp": 49.2,
+        "end_timestamp": 49.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1476,
+          1482
+        ]
+      },
+      {
+        "start_frame": 1488,
+        "end_frame": 1518,
+        "start_timestamp": 49.6,
+        "end_timestamp": 50.6,
+        "duration_seconds": 1.0,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1488,
+          1494,
+          1500,
+          1506,
+          1512,
+          1518
+        ]
+      },
+      {
+        "start_frame": 1530,
+        "end_frame": 1536,
+        "start_timestamp": 51.0,
+        "end_timestamp": 51.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1530,
+          1536
+        ]
+      },
+      {
+        "start_frame": 1554,
+        "end_frame": 1560,
+        "start_timestamp": 51.8,
+        "end_timestamp": 52.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1554,
+          1560
+        ]
+      },
+      {
+        "start_frame": 1608,
+        "end_frame": 1620,
+        "start_timestamp": 53.6,
+        "end_timestamp": 54.0,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          1608,
+          1614,
+          1620
+        ]
+      },
+      {
+        "start_frame": 1626,
+        "end_frame": 1632,
+        "start_timestamp": 54.2,
+        "end_timestamp": 54.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1626,
+          1632
+        ]
+      },
+      {
+        "start_frame": 1638,
+        "end_frame": 1656,
+        "start_timestamp": 54.6,
+        "end_timestamp": 55.2,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1638,
+          1644,
+          1650,
+          1656
+        ]
+      },
+      {
+        "start_frame": 1662,
+        "end_frame": 1692,
+        "start_timestamp": 55.4,
+        "end_timestamp": 56.4,
+        "duration_seconds": 1.0,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          1662,
+          1668,
+          1674,
+          1680,
+          1686,
+          1692
+        ]
+      },
+      {
+        "start_frame": 1704,
+        "end_frame": 1710,
+        "start_timestamp": 56.8,
+        "end_timestamp": 57.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1704,
+          1710
+        ]
+      },
+      {
+        "start_frame": 1716,
+        "end_frame": 1740,
+        "start_timestamp": 57.2,
+        "end_timestamp": 58.0,
+        "duration_seconds": 0.8,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          1716,
+          1722,
+          1728,
+          1734,
+          1740
+        ]
+      },
+      {
+        "start_frame": 1758,
+        "end_frame": 1764,
+        "start_timestamp": 58.6,
+        "end_timestamp": 58.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1758,
+          1764
+        ]
+      },
+      {
+        "start_frame": 1794,
+        "end_frame": 1800,
+        "start_timestamp": 59.8,
+        "end_timestamp": 60.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "chair",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1794,
+          1800
+        ]
+      },
+      {
+        "start_frame": 1818,
+        "end_frame": 1824,
+        "start_timestamp": 60.6,
+        "end_timestamp": 60.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1818,
+          1824
+        ]
+      },
+      {
+        "start_frame": 1842,
+        "end_frame": 1866,
+        "start_timestamp": 61.4,
+        "end_timestamp": 62.2,
+        "duration_seconds": 0.8,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          1842,
+          1848,
+          1854,
+          1860,
+          1866
+        ]
+      },
+      {
+        "start_frame": 1872,
+        "end_frame": 1878,
+        "start_timestamp": 62.4,
+        "end_timestamp": 62.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1872,
+          1878
+        ]
+      },
+      {
+        "start_frame": 1884,
+        "end_frame": 1926,
+        "start_timestamp": 62.8,
+        "end_timestamp": 64.2,
+        "duration_seconds": 1.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          1884,
+          1890,
+          1896,
+          1902,
+          1908,
+          1914,
+          1920,
+          1926
+        ]
+      },
+      {
+        "start_frame": 1938,
+        "end_frame": 1944,
+        "start_timestamp": 64.6,
+        "end_timestamp": 64.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1938,
+          1944
+        ]
+      },
+      {
+        "start_frame": 1962,
+        "end_frame": 1968,
+        "start_timestamp": 65.4,
+        "end_timestamp": 65.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1962,
+          1968
+        ]
+      },
+      {
+        "start_frame": 1980,
+        "end_frame": 1992,
+        "start_timestamp": 66.0,
+        "end_timestamp": 66.4,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1980,
+          1986,
+          1992
+        ]
+      },
+      {
+        "start_frame": 1998,
+        "end_frame": 2010,
+        "start_timestamp": 66.6,
+        "end_timestamp": 67.0,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          1998,
+          2004,
+          2010
+        ]
+      },
+      {
+        "start_frame": 2016,
+        "end_frame": 2028,
+        "start_timestamp": 67.2,
+        "end_timestamp": 67.6,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2016,
+          2022,
+          2028
+        ]
+      },
+      {
+        "start_frame": 2040,
+        "end_frame": 2046,
+        "start_timestamp": 68.0,
+        "end_timestamp": 68.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2040,
+          2046
+        ]
+      },
+      {
+        "start_frame": 2058,
+        "end_frame": 2064,
+        "start_timestamp": 68.6,
+        "end_timestamp": 68.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2058,
+          2064
+        ]
+      },
+      {
+        "start_frame": 2100,
+        "end_frame": 2106,
+        "start_timestamp": 70.0,
+        "end_timestamp": 70.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2100,
+          2106
+        ]
+      },
+      {
+        "start_frame": 2112,
+        "end_frame": 2118,
+        "start_timestamp": 70.4,
+        "end_timestamp": 70.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          2112,
+          2118
+        ]
+      },
+      {
+        "start_frame": 2124,
+        "end_frame": 2130,
+        "start_timestamp": 70.8,
+        "end_timestamp": 71.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2124,
+          2130
+        ]
+      },
+      {
+        "start_frame": 2136,
+        "end_frame": 2142,
+        "start_timestamp": 71.2,
+        "end_timestamp": 71.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2136,
+          2142
+        ]
+      },
+      {
+        "start_frame": 2148,
+        "end_frame": 2154,
+        "start_timestamp": 71.6,
+        "end_timestamp": 71.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2148,
+          2154
+        ]
+      },
+      {
+        "start_frame": 2166,
+        "end_frame": 2172,
+        "start_timestamp": 72.2,
+        "end_timestamp": 72.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2166,
+          2172
+        ]
+      },
+      {
+        "start_frame": 2178,
+        "end_frame": 2196,
+        "start_timestamp": 72.6,
+        "end_timestamp": 73.2,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2178,
+          2184,
+          2190,
+          2196
+        ]
+      },
+      {
+        "start_frame": 2202,
+        "end_frame": 2208,
+        "start_timestamp": 73.4,
+        "end_timestamp": 73.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2202,
+          2208
+        ]
+      },
+      {
+        "start_frame": 2214,
+        "end_frame": 2226,
+        "start_timestamp": 73.8,
+        "end_timestamp": 74.2,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2214,
+          2220,
+          2226
+        ]
+      },
+      {
+        "start_frame": 2262,
+        "end_frame": 2268,
+        "start_timestamp": 75.4,
+        "end_timestamp": 75.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2262,
+          2268
+        ]
+      },
+      {
+        "start_frame": 2274,
+        "end_frame": 2280,
+        "start_timestamp": 75.8,
+        "end_timestamp": 76.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2274,
+          2280
+        ]
+      },
+      {
+        "start_frame": 2286,
+        "end_frame": 2292,
+        "start_timestamp": 76.2,
+        "end_timestamp": 76.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2286,
+          2292
+        ]
+      },
+      {
+        "start_frame": 2298,
+        "end_frame": 2322,
+        "start_timestamp": 76.6,
+        "end_timestamp": 77.4,
+        "duration_seconds": 0.8,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2298,
+          2304,
+          2310,
+          2316,
+          2322
+        ]
+      },
+      {
+        "start_frame": 2358,
+        "end_frame": 2364,
+        "start_timestamp": 78.6,
+        "end_timestamp": 78.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2358,
+          2364
+        ]
+      },
+      {
+        "start_frame": 2370,
+        "end_frame": 2394,
+        "start_timestamp": 79.0,
+        "end_timestamp": 79.8,
+        "duration_seconds": 0.8,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "person",
+          "sink"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2370,
+          2376,
+          2382,
+          2388,
+          2394
+        ]
+      },
+      {
+        "start_frame": 2400,
+        "end_frame": 2406,
+        "start_timestamp": 80.0,
+        "end_timestamp": 80.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2400,
+          2406
+        ]
+      },
+      {
+        "start_frame": 2412,
+        "end_frame": 2454,
+        "start_timestamp": 80.4,
+        "end_timestamp": 81.8,
+        "duration_seconds": 1.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "bowl",
+          "chair",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2412,
+          2418,
+          2424,
+          2430,
+          2436,
+          2442,
+          2448,
+          2454
+        ]
+      },
+      {
+        "start_frame": 2460,
+        "end_frame": 2466,
+        "start_timestamp": 82.0,
+        "end_timestamp": 82.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2460,
+          2466
+        ]
+      },
+      {
+        "start_frame": 2472,
+        "end_frame": 2484,
+        "start_timestamp": 82.4,
+        "end_timestamp": 82.8,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2472,
+          2478,
+          2484
+        ]
+      },
+      {
+        "start_frame": 2490,
+        "end_frame": 2496,
+        "start_timestamp": 83.0,
+        "end_timestamp": 83.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2490,
+          2496
+        ]
+      },
+      {
+        "start_frame": 2508,
+        "end_frame": 2514,
+        "start_timestamp": 83.6,
+        "end_timestamp": 83.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2508,
+          2514
+        ]
+      },
+      {
+        "start_frame": 2520,
+        "end_frame": 2544,
+        "start_timestamp": 84.0,
+        "end_timestamp": 84.8,
+        "duration_seconds": 0.8,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2520,
+          2526,
+          2532,
+          2538,
+          2544
+        ]
+      },
+      {
+        "start_frame": 2568,
+        "end_frame": 2574,
+        "start_timestamp": 85.6,
+        "end_timestamp": 85.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2568,
+          2574
+        ]
+      },
+      {
+        "start_frame": 2604,
+        "end_frame": 2610,
+        "start_timestamp": 86.8,
+        "end_timestamp": 87.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2604,
+          2610
+        ]
+      },
+      {
+        "start_frame": 2628,
+        "end_frame": 2634,
+        "start_timestamp": 87.6,
+        "end_timestamp": 87.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "NEAR"
+        ],
+        "supporting_frame_ids": [
+          2628,
+          2634
+        ]
+      },
+      {
+        "start_frame": 2640,
+        "end_frame": 2652,
+        "start_timestamp": 88.0,
+        "end_timestamp": 88.4,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2640,
+          2646,
+          2652
+        ]
+      },
+      {
+        "start_frame": 2664,
+        "end_frame": 2670,
+        "start_timestamp": 88.8,
+        "end_timestamp": 89.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2664,
+          2670
+        ]
+      },
+      {
+        "start_frame": 2688,
+        "end_frame": 2694,
+        "start_timestamp": 89.6,
+        "end_timestamp": 89.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2688,
+          2694
+        ]
+      },
+      {
+        "start_frame": 2706,
+        "end_frame": 2712,
+        "start_timestamp": 90.2,
+        "end_timestamp": 90.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2706,
+          2712
+        ]
+      },
+      {
+        "start_frame": 2724,
+        "end_frame": 2730,
+        "start_timestamp": 90.8,
+        "end_timestamp": 91.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2724,
+          2730
+        ]
+      },
+      {
+        "start_frame": 2736,
+        "end_frame": 2742,
+        "start_timestamp": 91.2,
+        "end_timestamp": 91.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2736,
+          2742
+        ]
+      },
+      {
+        "start_frame": 2748,
+        "end_frame": 2766,
+        "start_timestamp": 91.6,
+        "end_timestamp": 92.2,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2748,
+          2754,
+          2760,
+          2766
+        ]
+      },
+      {
+        "start_frame": 2772,
+        "end_frame": 2784,
+        "start_timestamp": 92.4,
+        "end_timestamp": 92.8,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2772,
+          2778,
+          2784
+        ]
+      },
+      {
+        "start_frame": 2790,
+        "end_frame": 2796,
+        "start_timestamp": 93.0,
+        "end_timestamp": 93.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "NEAR",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2790,
+          2796
+        ]
+      },
+      {
+        "start_frame": 2862,
+        "end_frame": 2880,
+        "start_timestamp": 95.4,
+        "end_timestamp": 96.0,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2862,
+          2868,
+          2874,
+          2880
+        ]
+      },
+      {
+        "start_frame": 2886,
+        "end_frame": 2910,
+        "start_timestamp": 96.2,
+        "end_timestamp": 97.0,
+        "duration_seconds": 0.8,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2886,
+          2892,
+          2898,
+          2904,
+          2910
+        ]
+      },
+      {
+        "start_frame": 2916,
+        "end_frame": 2922,
+        "start_timestamp": 97.2,
+        "end_timestamp": 97.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2916,
+          2922
+        ]
+      },
+      {
+        "start_frame": 2964,
+        "end_frame": 2970,
+        "start_timestamp": 98.8,
+        "end_timestamp": 99.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          2964,
+          2970
+        ]
+      },
+      {
+        "start_frame": 2976,
+        "end_frame": 2988,
+        "start_timestamp": 99.2,
+        "end_timestamp": 99.6,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          2976,
+          2982,
+          2988
+        ]
+      },
+      {
+        "start_frame": 2994,
+        "end_frame": 3000,
+        "start_timestamp": 99.8,
+        "end_timestamp": 100.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "dining table"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          2994,
+          3000
+        ]
+      },
+      {
+        "start_frame": 3006,
+        "end_frame": 3012,
+        "start_timestamp": 100.2,
+        "end_timestamp": 100.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3006,
+          3012
+        ]
+      },
+      {
+        "start_frame": 3042,
+        "end_frame": 3048,
+        "start_timestamp": 101.4,
+        "end_timestamp": 101.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3042,
+          3048
+        ]
+      },
+      {
+        "start_frame": 3072,
+        "end_frame": 3078,
+        "start_timestamp": 102.4,
+        "end_timestamp": 102.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          3072,
+          3078
+        ]
+      },
+      {
+        "start_frame": 3084,
+        "end_frame": 3090,
+        "start_timestamp": 102.8,
+        "end_timestamp": 103.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3084,
+          3090
+        ]
+      },
+      {
+        "start_frame": 3102,
+        "end_frame": 3108,
+        "start_timestamp": 103.4,
+        "end_timestamp": 103.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3102,
+          3108
+        ]
+      },
+      {
+        "start_frame": 3120,
+        "end_frame": 3138,
+        "start_timestamp": 104.0,
+        "end_timestamp": 104.6,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "dining table",
+          "person",
+          "sink"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          3120,
+          3126,
+          3132,
+          3138
+        ]
+      },
+      {
+        "start_frame": 3144,
+        "end_frame": 3150,
+        "start_timestamp": 104.8,
+        "end_timestamp": 105.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bowl",
+          "cup",
+          "dining table",
+          "person",
+          "sink"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3144,
+          3150
+        ]
+      },
+      {
+        "start_frame": 3174,
+        "end_frame": 3180,
+        "start_timestamp": 105.8,
+        "end_timestamp": 106.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3174,
+          3180
+        ]
+      },
+      {
+        "start_frame": 3192,
+        "end_frame": 3210,
+        "start_timestamp": 106.4,
+        "end_timestamp": 107.0,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3192,
+          3198,
+          3204,
+          3210
+        ]
+      },
+      {
+        "start_frame": 3222,
+        "end_frame": 3228,
+        "start_timestamp": 107.4,
+        "end_timestamp": 107.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "dining table",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3222,
+          3228
+        ]
+      },
+      {
+        "start_frame": 3246,
+        "end_frame": 3252,
+        "start_timestamp": 108.2,
+        "end_timestamp": 108.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          3246,
+          3252
+        ]
+      },
+      {
+        "start_frame": 3270,
+        "end_frame": 3276,
+        "start_timestamp": 109.0,
+        "end_timestamp": 109.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3270,
+          3276
+        ]
+      },
+      {
+        "start_frame": 3288,
+        "end_frame": 3294,
+        "start_timestamp": 109.6,
+        "end_timestamp": 109.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "person",
+          "sink"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3288,
+          3294
+        ]
+      },
+      {
+        "start_frame": 3306,
+        "end_frame": 3312,
+        "start_timestamp": 110.2,
+        "end_timestamp": 110.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          3306,
+          3312
+        ]
+      },
+      {
+        "start_frame": 3324,
+        "end_frame": 3330,
+        "start_timestamp": 110.8,
+        "end_timestamp": 111.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          3324,
+          3330
+        ]
+      },
+      {
+        "start_frame": 3354,
+        "end_frame": 3372,
+        "start_timestamp": 111.8,
+        "end_timestamp": 112.4,
+        "duration_seconds": 0.6,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "cup",
+          "person"
+        ],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          3354,
+          3360,
+          3366,
+          3372
+        ]
+      },
+      {
+        "start_frame": 3384,
+        "end_frame": 3390,
+        "start_timestamp": 112.8,
+        "end_timestamp": 113.0,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          3384,
+          3390
+        ]
+      },
+      {
+        "start_frame": 3402,
+        "end_frame": 3408,
+        "start_timestamp": 113.4,
+        "end_timestamp": 113.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [],
+        "interaction_states": [],
+        "supporting_frame_ids": [
+          3402,
+          3408
+        ]
+      },
+      {
+        "start_frame": 3432,
+        "end_frame": 3438,
+        "start_timestamp": 114.4,
+        "end_timestamp": 114.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          3432,
+          3438
+        ]
+      },
+      {
+        "start_frame": 3492,
+        "end_frame": 3498,
+        "start_timestamp": 116.4,
+        "end_timestamp": 116.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3492,
+          3498
+        ]
+      },
+      {
+        "start_frame": 3522,
+        "end_frame": 3528,
+        "start_timestamp": 117.4,
+        "end_timestamp": 117.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3522,
+          3528
+        ]
+      },
+      {
+        "start_frame": 3546,
+        "end_frame": 3552,
+        "start_timestamp": 118.2,
+        "end_timestamp": 118.4,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "bottle",
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3546,
+          3552
+        ]
+      },
+      {
+        "start_frame": 3558,
+        "end_frame": 3564,
+        "start_timestamp": 118.6,
+        "end_timestamp": 118.8,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          3558,
+          3564
+        ]
+      },
+      {
+        "start_frame": 3576,
+        "end_frame": 3588,
+        "start_timestamp": 119.2,
+        "end_timestamp": 119.6,
+        "duration_seconds": 0.4,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "TOUCHING"
+        ],
+        "supporting_frame_ids": [
+          3576,
+          3582,
+          3588
+        ]
+      },
+      {
+        "start_frame": 3600,
+        "end_frame": 3606,
+        "start_timestamp": 120.0,
+        "end_timestamp": 120.2,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT"
+        ],
+        "supporting_frame_ids": [
+          3600,
+          3606
+        ]
+      },
+      {
+        "start_frame": 3612,
+        "end_frame": 3618,
+        "start_timestamp": 120.4,
+        "end_timestamp": 120.6,
+        "duration_seconds": 0.2,
+        "activity_label": "UNKNOWN",
+        "confidence": 0.0,
+        "description": "Insufficient evidence to infer a household activity.",
+        "objects": [
+          "person"
+        ],
+        "interaction_states": [
+          "MOVING_OBJECT",
+          "NEAR"
+        ],
+        "supporting_frame_ids": [
+          3612,
+          3618
+        ]
+      }
+    ],
+    "stage_status": {
+      "yolo": {
+        "available": true,
+        "calls": 605,
+        "inference_failures": 0
+      },
+      "mediapipe_hands": {
+        "available": true
+      },
+      "clip": {
+        "requested": false,
+        "available": false
+      }
+    },
+    "model_failures": [],
+    "elapsed_seconds": 93.63,
+    "outputs": {
+      "parquet_written": true,
+      "annotated_video": true
+    },
+    "limitations": [
+      "COCO weights are restricted to supported household classes. Use --detector yolo-world or trained --weights for broom/mop/cloth/sponge and other custom objects.",
+      "Interaction contact is geometric inference, not direct physical-contact proof."
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "start_frame": 0,
+    "end_frame": 3624,
+    "start_timestamp": 0.0,
+    "end_timestamp": 120.8,
+    "activity_label": "UNKNOWN",
+    "confidence": 0.0,
+    "description": "Insufficient evidence to infer a household activity.",
+    "objects": [
+      "apple",
+      "banana",
+      "bed",
+      "bottle",
+      "bowl",
+      "car",
+      "carrot",
+      "chair",
+      "clock",
+      "cup",
+      "dining table",
+      "hot dog",
+      "knife",
+      "laptop",
+      "microwave",
+      "mouse",
+      "orange",
+      "oven",
+      "person",
+      "potted plant",
+      "remote",
+      "sandwich",
+      "sink",
+      "spoon",
+      "tv",
+      "vase"
+    ],
+    "interaction_states": []
+  }
+]

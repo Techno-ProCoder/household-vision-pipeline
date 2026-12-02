@@ -1,0 +1,297 @@
+[
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 0,
+    "timestamp": 0.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 300,
+    "timestamp": 10.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 600,
+    "timestamp": 20.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 900,
+    "timestamp": 30.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.16326315728094964,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 3,
+        "object_class": "person"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.11346345483364316,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 6,
+        "object_class": "dining table"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.1035510651857453,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 3,
+        "object_class": "person"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.07196517452777089,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 6,
+        "object_class": "dining table"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1200,
+    "timestamp": 40.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1500,
+    "timestamp": 50.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 16.91705322265625,
+        "bbox_overlap": 0.05229289821063493,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 6,
+        "object_class": "dining table"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.043610530156093404,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 6,
+        "object_class": "dining table"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 1800,
+    "timestamp": 60.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.26824961452153195,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 11,
+        "object_class": "person"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2100,
+    "timestamp": 70.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.0862916197951574,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 3,
+        "object_class": "person"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2400,
+    "timestamp": 80.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.05323424097340068,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 3,
+        "object_class": "person"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.03227161983990714,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 6,
+        "object_class": "dining table"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.03398390204350016,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 3,
+        "object_class": "person"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.02060169446151156,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 6,
+        "object_class": "dining table"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 2700,
+    "timestamp": 90.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.031994271961460305,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 3,
+        "object_class": "person"
+      },
+      {
+        "state": "MOVING_OBJECT",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.03687903589753845,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 3,
+        "object_class": "person"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3000,
+    "timestamp": 100.0,
+    "events": []
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3300,
+    "timestamp": 110.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.06599023840203366,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 11,
+        "object_class": "person"
+      }
+    ]
+  },
+  {
+    "video_id": "cleaning_test",
+    "frame_id": 3600,
+    "timestamp": 120.0,
+    "events": [
+      {
+        "state": "TOUCHING",
+        "confidence": 0.9684637784957886,
+        "tip_distance": 2.522897720336914,
+        "palm_distance": 29.959993362426758,
+        "bbox_overlap": 0.0022203185605021536,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 11,
+        "object_class": "person"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.07886208750062419,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "left",
+        "object_id": 15,
+        "object_class": "person"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 0.0,
+        "bbox_overlap": 0.08823303298957738,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 11,
+        "object_class": "person"
+      },
+      {
+        "state": "TOUCHING",
+        "confidence": 1.0,
+        "tip_distance": 0.0,
+        "palm_distance": 43.80319690704346,
+        "bbox_overlap": 0.006026061728161707,
+        "inference": "geometric_proximity_not_physical_contact",
+        "hand_id": "right",
+        "object_id": 15,
+        "object_class": "person"
+      }
+    ]
+  }
+]

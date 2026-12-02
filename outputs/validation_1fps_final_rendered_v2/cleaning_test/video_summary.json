@@ -1,0 +1,257 @@
+{
+  "video_id": "cleaning_test",
+  "metadata": {
+    "fps": 30.0,
+    "frame_count": 3625,
+    "width": 480,
+    "height": 848,
+    "duration_seconds": 120.83333333333333
+  },
+  "mode": "lightweight",
+  "detector": "yolo",
+  "sampling_fps": 1.0,
+  "frames_processed": 121,
+  "frames_with_objects": 121,
+  "objects_detected": {
+    "yellow_cloth_candidate": 187,
+    "person": 127,
+    "cup": 40,
+    "bottle": 14,
+    "chair": 28,
+    "dining table": 38,
+    "bowl": 21
+  },
+  "unique_tracked_objects": 22,
+  "hand_detection": {
+    "frames_with_hands": 85,
+    "detections": 142,
+    "availability_error": null
+  },
+  "interaction_events": 180,
+  "interaction_counts_by_object_class": {
+    "yellow_cloth_candidate": 178,
+    "chair": 2
+  },
+  "activity_segments": 3,
+  "activity_counts": {
+    "UNKNOWN": 1,
+    "UNCLASSIFIED": 1,
+    "POSSIBLE_WIPING": 1
+  },
+  "activity_durations_seconds": {
+    "UNKNOWN": 0.0,
+    "UNCLASSIFIED": 0.0,
+    "POSSIBLE_WIPING": 118.0
+  },
+  "segments": [
+    {
+      "start_frame": 0,
+      "end_frame": 0,
+      "start_timestamp": 0.0,
+      "end_timestamp": 0.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNKNOWN",
+      "confidence": 0.0,
+      "description": "Insufficient evidence to infer a household activity.",
+      "objects": [
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [],
+      "supporting_frame_ids": [
+        0
+      ]
+    },
+    {
+      "start_frame": 30,
+      "end_frame": 30,
+      "start_timestamp": 1.0,
+      "end_timestamp": 1.0,
+      "duration_seconds": 0.0,
+      "activity_label": "UNCLASSIFIED",
+      "confidence": 0.2,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        30
+      ]
+    },
+    {
+      "start_frame": 60,
+      "end_frame": 3600,
+      "start_timestamp": 2.0,
+      "end_timestamp": 120.0,
+      "duration_seconds": 118.0,
+      "activity_label": "POSSIBLE_WIPING",
+      "confidence": 0.65,
+      "description": "Possible wiping inferred from a yellow-cloth visual candidate, hand proximity, and hand motion; cloth identity and contact are not verified.",
+      "objects": [
+        "bottle",
+        "bowl",
+        "chair",
+        "cup",
+        "dining table",
+        "person",
+        "yellow_cloth_candidate"
+      ],
+      "interaction_states": [
+        "NEAR",
+        "TOUCHING"
+      ],
+      "supporting_frame_ids": [
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        330,
+        360,
+        390,
+        420,
+        450,
+        480,
+        510,
+        540,
+        570,
+        600,
+        630,
+        660,
+        690,
+        720,
+        750,
+        780,
+        810,
+        840,
+        870,
+        900,
+        930,
+        960,
+        990,
+        1020,
+        1050,
+        1080,
+        1110,
+        1140,
+        1170,
+        1200,
+        1230,
+        1260,
+        1290,
+        1320,
+        1350,
+        1380,
+        1410,
+        1440,
+        1470,
+        1500,
+        1530,
+        1560,
+        1590,
+        1620,
+        1650,
+        1680,
+        1710,
+        1740,
+        1770,
+        1800,
+        1830,
+        1860,
+        1890,
+        1920,
+        1950,
+        1980,
+        2010,
+        2040,
+        2070,
+        2100,
+        2130,
+        2160,
+        2190,
+        2220,
+        2250,
+        2280,
+        2310,
+        2340,
+        2370,
+        2400,
+        2430,
+        2460,
+        2490,
+        2520,
+        2550,
+        2580,
+        2610,
+        2640,
+        2670,
+        2700,
+        2730,
+        2760,
+        2790,
+        2820,
+        2850,
+        2880,
+        2910,
+        2940,
+        2970,
+        3000,
+        3030,
+        3060,
+        3090,
+        3120,
+        3150,
+        3180,
+        3210,
+        3240,
+        3270,
+        3300,
+        3330,
+        3360,
+        3390,
+        3420,
+        3450,
+        3480,
+        3510,
+        3540,
+        3570,
+        3600
+      ]
+    }
+  ],
+  "stage_status": {
+    "yolo": {
+      "available": true,
+      "calls": 121,
+      "inference_failures": 0
+    },
+    "yellow_cloth_heuristic": {
+      "available": true,
+      "provenance": "HSV color segmentation; outputs are candidates, not trained-model detections"
+    },
+    "mediapipe_hands": {
+      "available": true
+    },
+    "clip": {
+      "requested": false,
+      "available": false
+    }
+  },
+  "model_failures": [],
+  "elapsed_seconds": 33.0,
+  "outputs": {
+    "parquet_written": true,
+    "annotated_video": true
+  },
+  "limitations": [
+    "COCO weights are restricted to supported household classes. YOLO-World initialization requires its CLIP text weights; use trained custom weights for reliable cloth identity.",
+    "Yellow-cloth candidates are HSV color evidence, not a trained object-model detection or verified cloth identity.",
+    "Interaction contact is geometric inference, not direct physical-contact proof."
+  ]
+}

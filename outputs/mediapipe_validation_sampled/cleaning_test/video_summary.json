@@ -1,0 +1,55 @@
+{
+  "video_id": "cleaning_test",
+  "metadata": {
+    "fps": 30.0,
+    "frame_count": 3625,
+    "width": 480,
+    "height": 848,
+    "duration_seconds": 120.83333333333333
+  },
+  "mode": "lightweight",
+  "detector": "yolo",
+  "frames_processed": 13,
+  "frames_with_objects": 12,
+  "objects_detected": {
+    "cup": 5,
+    "person": 10,
+    "bottle": 2,
+    "chair": 3,
+    "dining table": 5,
+    "bowl": 1
+  },
+  "unique_tracked_objects": 15,
+  "hand_detection": {
+    "frames_with_hands": 9,
+    "detections": 15,
+    "availability_error": null
+  },
+  "interaction_events": 19,
+  "activity_segments": 0,
+  "segments": [],
+  "stage_status": {
+    "yolo": {
+      "available": true,
+      "calls": 13,
+      "inference_failures": 0
+    },
+    "mediapipe_hands": {
+      "available": true
+    },
+    "clip": {
+      "requested": false,
+      "available": false
+    }
+  },
+  "model_failures": [],
+  "elapsed_seconds": 11.64,
+  "outputs": {
+    "parquet_written": true,
+    "annotated_video": false
+  },
+  "limitations": [
+    "COCO weights are restricted to supported household classes. Use --detector yolo-world or trained --weights for broom/mop/cloth/sponge and other custom objects.",
+    "Interaction contact is geometric inference, not direct physical-contact proof."
+  ]
+}

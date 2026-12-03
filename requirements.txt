@@ -4,7 +4,7 @@ opencv-contrib-python==4.11.0.86
 mediapipe==0.10.21
 ultralytics==8.4.225
 pyyaml>=6.0
-pyarrow==18.1.0
+pyarrow==23.0.1
 pillow>=11
 # CPU wheel used during validation; install the matching CUDA wheel separately if desired.
 torch==2.15.0+cpu
